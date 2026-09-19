@@ -188,15 +188,21 @@
       return;
     }
 
+    // pull back until the whole envelope sits in the lower part of the screen
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+    const scale = Math.min(0.92 * vw / envelope.offsetWidth, 0.5 * vh / envelope.offsetHeight, 1);
+    envelope.style.setProperty("--settle", `translateY(${Math.round(vh * 0.12)}px) scale(${scale.toFixed(4)})`);
+
     intro.classList.add("is-lifting");
-    at(450, () => intro.classList.add("is-flap-open"));
-    at(900, () => intro.classList.add("is-flap-behind"));
-    at(1300, () => intro.classList.add("is-letter-out"));
-    at(2900, () => {
+    at(900, () => intro.classList.add("is-flap-open"));
+    at(1380, () => intro.classList.add("is-flap-behind"));
+    at(1750, () => intro.classList.add("is-letter-out"));
+    at(3500, () => {
       intro.classList.add("is-leaving");
       reveal();
     });
-    at(3900, () => intro.classList.add("is-gone"));
+    at(4500, () => intro.classList.add("is-gone"));
   };
 
   const seal = () => {
@@ -210,7 +216,7 @@
     envelope.focus({ preventScroll: true });
   };
 
-  envelope.addEventListener("click", open);
+  intro.addEventListener("click", open);
   $("#reseal").addEventListener("click", seal);
 
   // ?open skips the envelope (handy when sharing a link to the details)
