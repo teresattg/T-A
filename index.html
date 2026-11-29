@@ -1,191 +1,129 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Clara &amp; Henry</title>
-  <meta name="description" content="You're invited. Tap the envelope to open.">
-  <meta name="theme-color" content="#c9d1ee">
-  <meta property="og:title" content="You're invited">
-  <meta property="og:description" content="Tap the envelope to open.">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ed">
+  <title>Alberto & Teresa · 28.08.2027</title>
+  <meta name="description" content="Nos casamos. Acompañadnos el 28 de agosto de 2027 en Los Jardines de Abril, Sant Joan d'Alacant.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Pinyon+Script&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body class="is-sealed">
-<!--
-THESIS: The link is stationery, not a website. It arrives sealed; the guest opens it with a tap and the invitation physically comes out. Refuses the category default of a photo hero with a countdown and a nav bar.
-OWN-WORLD: Powder-blue envelope stock with fibre grain, blind-embossed copperplate monogram, deep navy liner printed with a fine motif, cotton-white cards letterpressed in navy ink with Bodoni capitals and Pinyon script. Cards lie on the blue ground at slight angles like a laid-out suite.
-STORY: The guest feels personally invited, reads the formal invitation, then finds when, where, what to wear and the order of the day, and can add it to their calendar.
-FIRST VIEWPORT: The back of the envelope fills the phone screen, flap closed, its tip just below centre carrying the embossed monogram; "Tap to open" in spaced small caps near the bottom. Desktop: the same envelope as an object on the blue ground. The whole envelope is the button.
-FORM: Brief-pinned (user reference image of a pale blue envelope save-the-date); no roll.
-FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
--->
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio">A <span>&</span> T</a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#programa">Programa</a>
+      <a href="#lugar">El lugar</a>
+      <a href="#llegar">Cómo llegar</a>
+      <a href="#alojamiento">Alojamiento</a>
+      <a class="nav-rsvp" href="#confirmacion">Confirmar asistencia</a>
+    </nav>
+  </header>
 
-  <!-- ============ Envelope intro ============ -->
-  <div class="intro" id="intro">
-    <button class="envelope" id="envelope" type="button" aria-label="Open the invitation">
-      <span class="env-inside" aria-hidden="true"></span>
-
-      <span class="letter" aria-hidden="true">
-        <span class="letter-inner">
-          <span class="letter-kicker">You are invited</span>
-          <span class="letter-names">
-            <span data-field="partnerOne.first">Clara</span>
-            <span class="amp">&amp;</span>
-            <span data-field="partnerTwo.first">Henry</span>
-          </span>
-          <span class="letter-date" data-field="dateShort">12 · 06 · 2027</span>
-        </span>
-      </span>
-
-      <span class="env-pocket" aria-hidden="true">
-        <span class="pocket-side pocket-left"></span>
-        <span class="pocket-side pocket-right"></span>
-        <span class="pocket-bottom"></span>
-      </span>
-
-      <span class="env-flap" aria-hidden="true">
-        <span class="flap-front"></span>
-        <span class="flap-back"></span>
-      </span>
-
-      <span class="monogram" aria-hidden="true">
-        <span data-field="monogram.left">C</span><span class="mono-amp">&amp;</span><span data-field="monogram.right">H</span>
-      </span>
-
-      <span class="env-light" aria-hidden="true"></span>
-    </button>
-    <span class="tap-hint" aria-hidden="true">Tap to open</span>
-  </div>
-
-  <button class="music" id="music" type="button" aria-label="Play music" aria-pressed="false" hidden>
-    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>
-    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 5.5h3v13h-3zM13.5 5.5h3v13h-3z"/></svg>
-  </button>
-  <audio id="audio" loop preload="none"></audio>
-
-  <!-- ============ The suite ============ -->
-  <main class="suite" id="suite">
-
-    <div class="hero">
-      <article class="card card-invite" data-settle>
-        <div class="card-border">
-          <p class="small-caps" data-field="hosts">Together with their families</p>
-          <h1 class="names">
-            <span class="name" data-field="partnerOne.full">Clara Marie Santos</span>
-            <span class="script-amp">&amp;</span>
-            <span class="name" data-field="partnerTwo.full">Henry James Reyes</span>
-          </h1>
-          <p class="request">request the pleasure of your company<br>at the celebration of their marriage</p>
-          <p class="when">
-            <span data-field="dateWords.day">Saturday</span>,
-            <span data-field="dateWords.date">the twelfth of June</span><br>
-            <span data-field="dateWords.year">two thousand twenty-seven</span><br>
-            <span data-field="dateWords.time">at three o'clock in the afternoon</span>
-          </p>
-          <p class="where">
-            <span class="small-caps" data-field="ceremony.name">Chapel of St. Therese</span><br>
-            <span data-field="ceremony.address">Placeholder Road, Tagaytay City</span>
-          </p>
-          <p class="to-follow">Reception to follow</p>
-        </div>
-      </article>
-
-      <p class="countdown" id="countdown"></p>
-    </div>
-
-    <article class="card card-details" data-settle>
-      <h2 class="card-title">The Details</h2>
-      <div class="details-grid">
-        <section class="detail">
-          <h3 class="small-caps">Ceremony</h3>
-          <p class="detail-time" data-field="ceremony.time">3:00 in the afternoon</p>
-          <p class="detail-place" data-field="ceremony.name">Chapel of St. Therese</p>
-          <p class="detail-address" data-field="ceremony.address">Placeholder Road</p>
-          <a class="text-link" data-href="ceremony.mapUrl" href="#" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>
-            Directions
-          </a>
-        </section>
-        <div class="detail-rule" aria-hidden="true"></div>
-        <section class="detail">
-          <h3 class="small-caps">Reception</h3>
-          <p class="detail-time" data-field="reception.time">5:30 in the evening</p>
-          <p class="detail-place" data-field="reception.name">The Garden Pavilion</p>
-          <p class="detail-address" data-field="reception.address">Placeholder Avenue</p>
-          <a class="text-link" data-href="reception.mapUrl" href="#" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>
-            Directions
-          </a>
-        </section>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-art">
+        <img src="assets/ilustracion-alberto-teresa.png" alt="Ilustración en acuarela de Alberto y Teresa junto al mar">
       </div>
-      <div class="attire">
-        <h3 class="small-caps">Attire</h3>
-        <p class="attire-title" data-field="dressCode.title">Formal, in shades of blue</p>
-        <p class="attire-note" data-field="dressCode.note"></p>
-        <ul class="swatches" aria-label="Suggested colours">
-          <li style="--c:#e9eef6"><span>Mist</span></li>
-          <li style="--c:#b9c9e2"><span>Powder</span></li>
-          <li style="--c:#8095b8"><span>Slate</span></li>
-          <li style="--c:#44557a"><span>Dusk</span></li>
-          <li style="--c:#1f2c4a"><span>Navy</span></li>
-        </ul>
+      <div class="hero-copy">
+        <p class="eyebrow">¡NOS CASAMOS!</p>
+        <h1>Alberto <em>&</em> Teresa</h1>
+        <p class="hero-date">28 · AGOSTO · 2027</p>
+        <p class="hero-place">Los Jardines de Abril · Sant Joan d'Alacant</p>
+        <a class="button" href="#programa">Acompañadnos <span>↓</span></a>
       </div>
-    </article>
+      <div class="sun-stamp" aria-hidden="true">UN DÍA<br>PARA<br>RECORDAR</div>
+    </section>
 
-    <article class="card card-schedule" data-settle>
-      <h2 class="card-title">Order of the Day</h2>
-      <ol class="schedule" id="schedule"></ol>
-    </article>
-
-    <article class="vellum" data-settle>
-      <p class="note" data-field="note"></p>
-      <p class="signature">
-        <span data-field="partnerOne.first">Clara</span> &amp; <span data-field="partnerTwo.first">Henry</span>
-      </p>
-    </article>
-
-    <article class="card card-stay" data-settle>
-      <h2 class="card-title">Staying Over</h2>
-      <ul class="stay" id="stay"></ul>
-    </article>
-
-    <article class="card card-reply" data-settle>
-      <div class="card-border">
-        <h2 class="card-title">Kindly Reply</h2>
-        <p class="reply-by">by <span data-field="rsvp.by">the first of May, 2027</span></p>
-        <div class="reply-lines" aria-hidden="true">
-          <span>M</span><i></i>
-          <span class="reply-options"><b>joyfully accepts</b><b>regretfully declines</b></span>
-        </div>
-        <a class="button" id="rsvp-link" href="#" target="_blank" rel="noopener" hidden>Reply online</a>
-        <p class="reply-pending" id="rsvp-pending">Reply details will follow with your formal invitation.</p>
+    <section class="countdown-section">
+      <p class="eyebrow">CADA VEZ QUEDA MENOS</p>
+      <h2>La cuenta atrás</h2>
+      <div class="countdown" aria-label="Cuenta atrás">
+        <div><strong id="days">—</strong><span>días</span></div>
+        <div><strong id="hours">—</strong><span>horas</span></div>
+        <div><strong id="minutes">—</strong><span>minutos</span></div>
+        <div><strong id="seconds">—</strong><span>segundos</span></div>
       </div>
-    </article>
+      <p class="date-line">28 de agosto de 2027</p>
+    </section>
 
-    <article class="card card-faq" data-settle>
-      <h2 class="card-title">Good to Know</h2>
-      <div class="faq" id="faq"></div>
-    </article>
+    <section class="section schedule-section" id="programa">
+      <div class="section-heading">
+        <p class="eyebrow">EL GRAN DÍA</p>
+        <h2>El programa</h2>
+        <p>Un día para disfrutar sin mirar el reloj.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="time">18:00</span><div><h3>La ceremonia</h3><p>Los Jardines de Abril</p><small>Hora orientativa, pendiente de confirmación.</small></div><span class="timeline-icon">✳</span></article>
+        <article class="timeline-item"><span class="time">19:00</span><div><h3>El cóctel</h3><p>Los Jardines de Abril</p><small>Hora orientativa, pendiente de confirmación.</small></div><span class="timeline-icon">☼</span></article>
+        <article class="timeline-item"><span class="time">21:00</span><div><h3>El banquete</h3><p>Los Jardines de Abril</p><small>Hora orientativa, pendiente de confirmación.</small></div><span class="timeline-icon">✿</span></article>
+        <article class="timeline-item"><span class="time">22:00</span><div><h3>¡Que empiece la fiesta!</h3><p>Música, baile y muchas ganas de celebrarlo.</p></div><span class="timeline-icon">♫</span></article>
+        <article class="timeline-item"><span class="time">03:00</span><div><h3>Fin de la celebración</h3><p>Hasta aquí llega la fiesta… ¡por esta vez!</p></div><span class="timeline-icon">☾</span></article>
+      </div>
+      <p class="note">Los horarios de ceremonia, cóctel y banquete son provisionales. Actualizaremos esta página cuando estén confirmados.</p>
+    </section>
 
-    <footer class="closing">
-      <p class="closing-mono" aria-hidden="true">
-        <span data-field="monogram.left">C</span><span class="mono-amp">&amp;</span><span data-field="monogram.right">H</span>
-      </p>
-      <p class="small-caps closing-date" data-field="dateShort">12 · 06 · 2027</p>
-      <button class="button button-ghost" id="add-cal" type="button">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="1.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>
-        Add to calendar
-      </button>
-      <button class="text-link reseal" id="reseal" type="button">Seal the envelope again</button>
-    </footer>
+    <section class="venue-section" id="lugar">
+      <div class="venue-photo">
+        <div class="venue-overlay"><p class="eyebrow">EL ESCENARIO</p><h2>Nos vemos<br><em>en el jardín</em></h2></div>
+      </div>
+      <div class="venue-info">
+        <p class="eyebrow">UN SOLO LUGAR, TODO EL DÍA</p>
+        <h2>Los Jardines de Abril</h2>
+        <p>La ceremonia, el cóctel, el banquete y la fiesta tendrán lugar en el mismo espacio. Así solo tendréis que preocuparos de disfrutar.</p>
+        <p class="address">Sant Joan d'Alacant · Alicante</p>
+        <a class="text-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Los+Jardines+de+Abril+Sant+Joan+d%27Alacant">Ver ubicación en Google Maps ↗</a>
+      </div>
+    </section>
+
+    <section class="section getting-there" id="llegar">
+      <div class="section-heading">
+        <p class="eyebrow">PARA QUE NO OS PERDÁIS</p>
+        <h2>Cómo llegar</h2>
+        <p>Estamos en Sant Joan d'Alacant, muy cerca de Alicante y de la Playa de San Juan.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card"><span class="card-icon">⌖</span><h3>En coche</h3><p>Podéis introducir Los Jardines de Abril en vuestro navegador para llegar directamente al recinto. Añadiremos aquí información de aparcamiento cuando esté confirmada.</p></article>
+        <article class="info-card"><span class="card-icon">✈</span><h3>En avión</h3><p>El aeropuerto más cercano es Alicante-Elche Miguel Hernández (ALC), a unos 25 minutos en coche, según el tráfico.</p></article>
+        <article class="info-card"><span class="card-icon">↗</span><h3>En taxi</h3><p>Si preferís no conducir, podéis organizar el desplazamiento en taxi o vehículo con conductor desde Alicante o vuestro alojamiento.</p></article>
+      </div>
+    </section>
+
+    <section class="stay-section" id="alojamiento">
+      <div class="stay-copy">
+        <p class="eyebrow">VENIR DE FUERA</p>
+        <h2>¿Dónde<br><em>alojarse?</em></h2>
+        <p>Si necesitáis pasar la noche por la zona, podéis buscar alojamiento en Sant Joan d'Alacant, Playa de San Juan o Alicante.</p>
+        <a class="button button-light" target="_blank" rel="noopener" href="https://www.google.com/maps/search/hoteles+Sant+Joan+d%27Alacant/">Ver alojamientos cercanos ↗</a>
+      </div>
+      <div class="stay-decoration" aria-hidden="true">☼</div>
+    </section>
+
+    <section class="section rsvp-section" id="confirmacion">
+      <p class="eyebrow">LO MÁS IMPORTANTE</p>
+      <h2>¿Contamos contigo?</h2>
+      <p>Nos hace muchísima ilusión compartir este día con vosotros. Confírmanos vuestra asistencia cuando recibáis la invitación.</p>
+      <div class="rsvp-panel">
+        <p class="rsvp-title">Confirmación de asistencia</p>
+        <p>En breve habilitaremos aquí el formulario para confirmar asistencia, indicar acompañantes y comunicar alergias o intolerancias.</p>
+        <a class="button" href="mailto:albertoyteresa@example.com?subject=Confirmaci%C3%B3n%20de%20asistencia">Contactar con nosotros</a>
+        <small>Este correo es provisional y debe sustituirse por el que queráis utilizar.</small>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">28 · 08 · 2027</p>
+      <h2>¡Qué ganas de<br><em>celebrarlo juntos!</em></h2>
+      <p>Con cariño, Alberto & Teresa</p>
+      <div class="closing-heart">♡</div>
+    </section>
   </main>
 
-
-  <script src="main.js"></script>
+  <footer><span>A & T</span><span>28.08.2027 · Sant Joan d'Alacant</span></footer>
+  <script src="script.js"></script>
 </body>
 </html>

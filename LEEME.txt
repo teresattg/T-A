@@ -1,0 +1,24 @@
+# Web de boda · Alberto & Teresa
+
+Paquete inicial para GitHub Pages.
+
+## Archivos
+- `index.html`: contenido y secciones.
+- `style.css`: diseño adaptable a móvil y ordenador.
+- `script.js`: cuenta atrás y menú móvil.
+- `assets/ilustracion-alberto-teresa.png`: ilustración de portada.
+
+## Publicación
+1. Descomprime el ZIP.
+2. Entra en tu repositorio de GitHub Pages.
+3. Sube `index.html`, `style.css`, `script.js` y la carpeta `assets` a la raíz del repositorio.
+4. Si GitHub pregunta si quieres sustituir `index.html`, confirma cuando estés segura de que estás trabajando en el repositorio correcto.
+
+## Pendiente de personalizar antes de publicar definitivamente
+- Confirmar horarios de ceremonia, cóctel y banquete.
+- Añadir teléfono/correo real de contacto.
+- Configurar un formulario RSVP (Google Forms o Formspree).
+- Añadir hoteles recomendados y, si procede, información de transporte/aparcamiento.
+- Revisar la dirección exacta del recinto y el enlace de mapa.
+
+La web no envía todavía confirmaciones: el botón de contacto abre el correo del visitante y usa una dirección provisional `albertoyteresa@example.com`.
