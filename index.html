@@ -515,17 +515,28 @@ button,.submit,.venue a{font-family:'Kalam',cursive!important;font-size:16px!imp
 }
 </style><style id="cover-photo-layout">
 #inicio.hero{padding:42px 18px 58px!important}
-#inicio .cover-typography{max-width:1080px!important}
-#inicio .cover-photo-wrap{width:min(100%,560px);margin:28px auto 26px;overflow:hidden;border:8px solid rgba(248,244,229,.75);box-shadow:0 12px 32px rgba(67,78,53,.13);background:#e9dfcc}
-#inicio .cover-photo{display:block;width:100%;height:clamp(280px,48vw,510px);object-fit:cover;object-position:center 45%}
-#inicio .cover-kicker{margin:16px 0 7px!important}
-#inicio .cover-names{margin-bottom:0!important}
-@media(max-width:600px){#inicio.hero{padding:28px 16px 42px!important}#inicio .cover-photo-wrap{width:min(100%,420px);margin:18px auto 20px;border-width:5px}#inicio .cover-photo{height:clamp(260px,78vw,390px);object-position:center 45%}}
+#inicio .cover-typography{max-width:1080px!important;position:relative}
+#inicio .cover-initials{margin-bottom:12px}
+#inicio .cover-kicker{margin:8px 0 5px!important}
+#inicio .cover-names{margin:0 auto 4px!important;position:relative;z-index:2}
+#inicio .cover-photo-wrap{width:min(100%,760px);height:clamp(300px,43vw,500px);margin:-4px auto -18px;position:relative;overflow:hidden;background:transparent}
+#inicio .cover-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 45%;opacity:.88;
+-webkit-mask-image:radial-gradient(ellipse 75% 68% at 50% 48%,#000 48%,rgba(0,0,0,.92) 64%,transparent 100%);
+mask-image:radial-gradient(ellipse 75% 68% at 50% 48%,#000 48%,rgba(0,0,0,.92) 64%,transparent 100%)}
+#inicio .cover-date,#inicio .cover-place{position:relative;z-index:2;text-shadow:0 1px 5px rgba(248,242,226,.8)}
+#inicio .cover-date{margin-top:-2px!important}
+#inicio .cover-flourish{margin-top:0!important}
+@media(max-width:600px){
+#inicio.hero{padding:28px 16px 42px!important}
+#inicio .cover-photo-wrap{width:min(112%,520px);height:clamp(270px,82vw,390px);margin:0 auto -14px}
+#inicio .cover-photo{object-position:center 45%;opacity:.86;-webkit-mask-image:radial-gradient(ellipse 78% 70% at 50% 48%,#000 43%,rgba(0,0,0,.88) 65%,transparent 100%);mask-image:radial-gradient(ellipse 78% 70% at 50% 48%,#000 43%,rgba(0,0,0,.88) 65%,transparent 100%)}
+}
 </style></head><body><div aria-hidden="true" class="azulejo-frieze"></div><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-typography" aria-label="T y A. Boda de Teresa y Alberto. 28 de agosto de 2027. Sant Joan d'Alacant.">
-    <div class="cover-initials">T<span>&amp;</span>A</div><div class="cover-photo-wrap"><img class="cover-photo" src="033e4f3f-a3f9-481a-a4ee-3f5e2c427d28_Original%20(1).JPG" alt="Teresa y Alberto"/></div>
+    <div class="cover-initials">T<span>&amp;</span>A</div>
     <div class="cover-kicker">Boda de</div>
     <h1 class="cover-names"><span>Teresa</span><em>y</em><span>Alberto</span></h1>
+    <div class="cover-photo-wrap"><img class="cover-photo" src="033e4f3f-a3f9-481a-a4ee-3f5e2c427d28_Original%20(1).JPG" alt="Teresa y Alberto"/></div>
     <div class="cover-flourish" aria-hidden="true">❧</div>
     <p class="cover-date">28 de agosto de 2027</p>
     <p class="cover-place">Sant Joan d'Alacant</p>
