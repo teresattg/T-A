@@ -215,7 +215,7 @@ header {background:rgba(223,208,184,.94) !important;}
         <div class="rsvp-choice"><label><input type="radio" name="attendance" value="Sí" required/> Sí, asistiremos</label><label><input type="radio" name="attendance" value="No"/> No podremos asistir</label></div>
       </div>
       <div id="rsvp-guests-area" hidden>
-        <div class="rsvp-guests-heading"><h3>Personas que asistiréis</h3><p>Indica el nombre y un apellido de cada invitado, incluido tú si también vienes.</p></div>
+        <div class="rsvp-guests-heading"><h3>Personas que asistiréis</h3><p>Tu nombre y apellido aparecerán ya rellenados en la primera persona. Añade aquí al resto de invitados.</p></div>
         <div id="rsvp-guests"></div>
         <button class="rsvp-add" type="button" id="rsvp-add-guest">+ Añadir otra persona</button>
       </div>
@@ -248,11 +248,15 @@ header {background:rgba(223,208,184,.94) !important;}
  const addButton=document.getElementById('rsvp-add-guest');
  const endpoint='https://script.google.com/macros/s/AKfycbzGYtlyRRDUGBjLuhqrSDqfj_22MUiThaipgxSftGdwzzopXyun8SGmaLjx8wbDDiibWA/exec';
  let count=0;
- function addGuest(){
+ function addGuest(prefill){
    count++;
    const card=document.createElement('div');
    card.className='guest-card';
    card.innerHTML='<div class="guest-card-head"><strong>Invitado/a</strong><button type="button" class="guest-remove">Eliminar</button></div><div class="guest-grid"><div class="field"><label>Nombre</label><input class="guest-name" required maxlength="60" placeholder="Nombre"></div><div class="field"><label>Primer apellido</label><input class="guest-surname" required maxlength="60" placeholder="Un apellido"></div></div><label class="guest-menu"><input type="checkbox" class="guest-child-menu"> Necesita menú infantil</label><div class="guest-allergy"><label>Alergias, intolerancias o necesidades alimentarias</label><textarea class="guest-allergies" maxlength="500" placeholder="Indica aquí cualquier alergia, intolerancia o necesidad especial. Déjalo en blanco si no hay ninguna."></textarea></div>';
+   if(prefill){
+     card.querySelector('.guest-name').value=prefill.name||'';
+     card.querySelector('.guest-surname').value=prefill.surname||'';
+   }
    card.querySelector('.guest-remove').addEventListener('click',()=>{card.remove();renumber();});
    guestList.appendChild(card);renumber();
  }
@@ -260,7 +264,12 @@ header {background:rgba(223,208,184,.94) !important;}
  document.querySelectorAll('input[name="attendance"]').forEach(r=>r.addEventListener('change',()=>{
    const yes=r.value==='Sí'&&r.checked;
    guestArea.hidden=!yes;
-   if(yes&&guestList.children.length===0)addGuest();
+   if(yes&&guestList.children.length===0){
+     addGuest({
+       name:form.senderName.value.trim(),
+       surname:form.senderSurname.value.trim()
+     });
+   }
    guestList.querySelectorAll('input,textarea').forEach(el=>el.required=yes&&(el.classList.contains('guest-name')||el.classList.contains('guest-surname')));
  }));
  addButton.addEventListener('click',addGuest);
