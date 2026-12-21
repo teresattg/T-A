@@ -189,31 +189,37 @@ header {background:rgba(223,208,184,.94) !important;}
 @media(max-width:600px){#asistencia .guest-grid{grid-template-columns:1fr}#asistencia .rsvp-choice{gap:12px;flex-direction:column}}
 </style>
 <style id="relaxed-typography">
-/* Tipografía más cercana y desenfadada para toda la web */
-body, button, input, select, textarea, label, .links a, .eyebrow,
-.band, .section-heading p, .count span, .venue .type, .preboda .type,
-.soon, .map-legend a, .map-note, .notice {
+/* Aplicación global: evita que queden textos con las fuentes clásicas anteriores */
+*,
+*::before,
+*::after {
   font-family:'Nunito Sans',sans-serif !important;
 }
-h1, h2, h3, .mark, .date, .intro, .art-label, .count strong,
-.event time, .preboda p, .hotel h3, footer, .couple-name,
-.leaflet-popup-content {
+/* Letra manuscrita para todos los textos que funcionan como títulos o destacados */
+h1,h2,h3,h4,h5,h6,
+.mark,.couple-name,.date,.intro,.art-label,
+.count strong,.event time,.preboda p,
+.hotel h3,footer,.section-heading h2,
+.program h2,.venue h3,.leaflet-popup-content strong {
   font-family:'Caveat',cursive !important;
+  font-weight:600 !important;
 }
-h1 {font-weight:600 !important; letter-spacing:-.025em !important;}
-h2 {font-weight:600 !important; line-height:1.02 !important;}
-h3 {font-weight:600 !important;}
-.mark {font-size:36px !important;font-weight:600 !important;}
-.date {font-size:38px !important;font-weight:600 !important;}
+/* Ajustes de lectura y consistencia */
+body {font-family:'Nunito Sans',sans-serif !important;}
+p,li,address,small,label,input,select,textarea,button,a,span {
+  font-family:'Nunito Sans',sans-serif !important;
+}
+h1 {letter-spacing:-.025em !important;}
+h2,h3 {line-height:1.05 !important;}
+.mark {font-size:36px !important;}
+.date {font-size:38px !important;}
 .intro {font-size:31px !important;line-height:1.18 !important;}
 .art-label {font-size:29px !important;}
-.count strong {font-weight:600 !important;}
-.event time {font-size:36px !important;font-weight:600 !important;}
+.event time {font-size:36px !important;}
 footer {font-size:34px !important;}
-.couple-name {font-weight:600 !important;letter-spacing:0 !important;}
 label {letter-spacing:.015em !important;font-weight:700 !important;}
-input, select, textarea {font-size:15px !important;font-weight:500 !important;}
-button, .submit, .venue a {font-weight:800 !important;letter-spacing:.055em !important;}
+input,select,textarea {font-size:15px !important;font-weight:500 !important;}
+button,.submit,.venue a {font-weight:800 !important;letter-spacing:.055em !important;}
 @media(max-width:700px){
  .intro{font-size:28px !important}
  .date{font-size:34px !important}
