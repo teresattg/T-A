@@ -1220,6 +1220,73 @@ header::before{display:none!important;background:none!important;content:none!imp
 }
 </style>
 
+
+<style id="navigation-rebuilt-clean-layout">
+/* Reinicio completo de la barra superior */
+body > header{
+  position:sticky!important;top:0!important;z-index:50!important;
+  display:block!important;width:100%!important;height:180px!important;min-height:180px!important;
+  margin:0!important;padding:0!important;
+  background:#e4d2b9!important;border:0!important;border-radius:0!important;
+  box-shadow:none!important;backdrop-filter:none!important;overflow:visible!important;
+}
+body > header::before, body > header::after{content:none!important;display:none!important}
+body > header > nav.nav{
+  display:grid!important;grid-template-columns:auto 1fr!important;
+  align-items:center!important;justify-content:initial!important;
+  width:100%!important;max-width:none!important;height:180px!important;min-height:180px!important;
+  margin:0!important;padding:0 2.7vw!important;gap:0!important;
+  flex-wrap:nowrap!important;
+}
+body > header .nav > a.mark{
+  display:block!important;justify-self:start!important;align-self:center!important;
+  margin:0!important;padding:0!important;
+  font-family:'Kalam',cursive!important;font-size:86px!important;font-weight:700!important;
+  line-height:1!important;letter-spacing:-.065em!important;
+  color:#526344!important;text-decoration:none!important;white-space:nowrap!important;
+}
+body > header .nav > a.mark .amp{
+  display:inline!important;font-family:'Kalam',cursive!important;font-size:inherit!important;
+  font-weight:700!important;color:#a9823d!important;margin:0 .015em!important;
+}
+body > header .nav > .links{
+  display:flex!important;justify-self:end!important;align-self:center!important;
+  align-items:center!important;justify-content:flex-end!important;
+  width:auto!important;margin:0!important;padding:0!important;
+  gap:clamp(34px,3.2vw,66px)!important;flex-wrap:nowrap!important;
+}
+body > header .nav > .links a{
+  display:inline-block!important;margin:0!important;padding:0!important;
+  border:0!important;background:transparent!important;
+  font-family:'Kalam',cursive!important;font-size:45px!important;font-weight:700!important;
+  line-height:1.12!important;letter-spacing:0!important;text-transform:uppercase!important;
+  color:#526344!important;text-decoration:none!important;white-space:nowrap!important;
+}
+@media(max-width:1100px) and (min-width:701px){
+ body > header,body > header > nav.nav{height:140px!important;min-height:140px!important}
+ body > header .nav > a.mark{font-size:66px!important}
+ body > header .nav > .links{gap:clamp(16px,2vw,28px)!important}
+ body > header .nav > .links a{font-size:clamp(23px,3vw,34px)!important}
+}
+@media(max-width:700px){
+ body > header{height:auto!important;min-height:112px!important}
+ body > header > nav.nav{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:center!important;gap:5px!important;
+  height:auto!important;min-height:112px!important;padding:8px 10px 12px!important;
+ }
+ body > header .nav > a.mark{font-size:48px!important;line-height:.95!important}
+ body > header .nav > .links{
+  display:flex!important;width:100%!important;justify-content:center!important;
+  gap:clamp(8px,2.7vw,18px)!important;flex-wrap:nowrap!important;
+ }
+ body > header .nav > .links a{
+  font-size:clamp(12px,3.2vw,18px)!important;line-height:1!important;
+  letter-spacing:0!important;
+ }
+}
+</style>
+
 </head><body><div aria-hidden="true" class="azulejo-frieze"></div><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-invitation-image-wrap">
     <img class="cover-invitation-image" src="Invitación de boda en acuarela floral.png" alt="Invitación de boda en acuarela floral"/>
