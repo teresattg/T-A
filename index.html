@@ -914,15 +914,65 @@ img,picture,video,.motif,.event-motif,.azulejo-frieze,body::before{
 }
 </style>
 
+
+<style id="approved-watercolor-bougainvillea-cover">
+#inicio.hero{
+  position:relative!important;isolation:isolate!important;overflow:hidden!important;
+  min-height:100vh!important;height:auto!important;background:#f4eee4!important;
+  background-image:none!important;display:flex!important;align-items:center!important;justify-content:center!important;
+}
+#inicio .cover-typography{
+  position:relative!important;z-index:2!important;width:min(100%,1080px)!important;
+  margin:0 auto!important;padding:clamp(34px,6vh,76px) 28px 54px!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center!important;
+}
+#inicio .cover-watercolor-wrap{
+  position:relative!important;width:min(900px,88vw)!important;margin:0 auto!important;
+  line-height:0!important;
+}
+#inicio img.cover-watercolor-image{
+  display:block!important;visibility:visible!important;width:100%!important;height:auto!important;
+  max-height:72vh!important;object-fit:contain!important;margin:0 auto!important;
+  border:0!important;box-shadow:none!important;
+}
+#inicio .cover-names{
+  position:absolute!important;z-index:3!important;left:50%!important;top:17%!important;
+  transform:translateX(-50%)!important;width:94%!important;margin:0!important;
+  font-family:'Allura',cursive!important;font-size:clamp(48px,7.3vw,94px)!important;
+  line-height:1!important;font-weight:400!important;font-style:normal!important;
+  color:#8A684B!important;letter-spacing:0!important;text-shadow:0 1px 3px rgba(255,250,240,.38)!important;
+  white-space:nowrap!important;
+}
+#inicio .cover-date{
+  margin:12px auto 0!important;padding:0!important;
+  font-family:'Allura',cursive!important;font-size:clamp(28px,3.4vw,43px)!important;
+  line-height:1.15!important;color:#9A795B!important;font-weight:400!important;
+  text-align:center!important;
+}
+#inicio .cover-bougainvillea{
+  display:block!important;visibility:visible!important;position:absolute!important;inset:0!important;
+  z-index:1!important;width:100%!important;height:100%!important;object-fit:fill!important;
+  pointer-events:none!important;opacity:.92!important;
+}
+#inicio .cover-initials,#inicio .cover-kicker,#inicio .cover-flourish,#inicio .cover-place{display:none!important}
+@media(max-width:700px){
+ #inicio.hero{min-height:88svh!important}
+ #inicio .cover-typography{padding:42px 12px 40px!important}
+ #inicio .cover-watercolor-wrap{width:96vw!important}
+ #inicio img.cover-watercolor-image{max-height:62vh!important}
+ #inicio .cover-names{top:18%!important;font-size:clamp(37px,9vw,62px)!important;width:96%!important}
+ #inicio .cover-date{font-size:clamp(25px,6vw,34px)!important;margin-top:8px!important}
+}
+</style>
+
 </head><body><div aria-hidden="true" class="azulejo-frieze"></div><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
-  <div class="cover-typography" aria-label="T y A. Boda de Teresa y Alberto. 28 de agosto de 2027. Sant Joan d'Alacant.">
-    <div class="cover-initials">T<span>&amp;</span>A</div>
-    <div class="cover-kicker">Boda de</div>
-    <h1 class="cover-names"><span>Teresa</span><em>y</em><span>Alberto</span></h1>
-    <div class="cover-watercolor-wrap"><img class="cover-watercolor-image" src="Pareja en la cima frente al mar.png" alt="Ilustración en acuarela de Teresa y Alberto en la cima frente al mar"/></div>
-    <div class="cover-flourish" aria-hidden="true">❧</div>
-    <p class="cover-date">28 de agosto de 2027</p>
-    <p class="cover-place">Sant Joan d'Alacant</p>
+  <img class="cover-bougainvillea" src="buganvilla-portada.svg" alt="" aria-hidden="true"/>
+  <div class="cover-typography" aria-label="Teresa y Alberto. Sábado, 28 de agosto de 2027.">
+    <div class="cover-watercolor-wrap">
+      <h1 class="cover-names">Teresa y Alberto</h1>
+      <img class="cover-watercolor-image" src="Pareja en la cima frente al mar.png" alt="Ilustración en acuarela de Teresa y Alberto en la cima frente al mar"/>
+    </div>
+    <p class="cover-date">Sábado, 28 de agosto de 2027</p>
   </div>
 </section><section class="section" id="cuenta"><div class="section-heading"><p data-i="until">Nos vemos el</p><h2 data-i="countTitle">La cuenta atrás</h2></div><div class="count"><div><strong id="days">—</strong><span data-i="days">Días</span></div><div><strong id="hours">—</strong><span data-i="hours">Horas</span></div><div><strong id="minutes">—</strong><span data-i="minutes">Minutos</span></div><div><strong id="seconds">00</strong><span data-i="seconds">Segundos</span></div></div></section><section class="program" id="programa"><div class="program-inner"><div class="section-heading"><p data-i="day">Sábado, 28 de agosto de 2027</p><h2 data-i="programTitle">El programa</h2></div><p class="program-intro">Toda la boda se desarrollará en la finca Jardines de Abril.</p><div class="timeline"><div class="event"><time>18:00h</time><div><h3>Ceremonia</h3></div></div><div class="event"><time>19:00h</time><div><h3>Coctel</h3></div></div><div class="event"><time>21:00h</time><div><h3>Banquete</h3></div></div><div class="event"><time>22:00</time><div><h3>Baile</h3></div></div><div class="event"><time>03:00</time><div><h3>Final de fiesta</h3></div></div></div></div></section><section class="section" id="lugares"><div class="section-heading"><p data-i="where">Ceremonia, cóctel, banquete y fiesta</p><h2 data-i="placesTitle">El lugar</h2></div><div class="venue-grid"><article class="venue"><div class="type">Toda la celebración</div><h3>Los Jardines de Abril</h3><address>Sant Joan d'Alacant · Alicante · España</address><a href="https://www.google.com/maps/search/?api=1&amp;query=Los+Jardines+de+Abril+Sant+Joan+d%27Alacant" rel="noopener" target="_blank">Ver en el mapa</a></article></div></section><section class="section map-section" id="mapa"><div class="section-heading"><p data-i="mapKicker">Para orientaros</p><h2 data-i="mapTitle">Mapa de la boda</h2><p data-i="mapIntro">Todos los momentos de la boda tendrán lugar en Los Jardines de Abril.</p></div><div aria-label="Mapa de Google Maps de la Playa de San Juan" id="wedding-map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Los%20Jardines%20de%20Abril%20Sant%20Joan%20d%27Alacant&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed" style="position:absolute;top:-66px;left:0;width:100%;height:calc(100% + 66px);border:0;display:block" title="Los Jardines de Abril · Sant Joan d'Alacant"></iframe></div></section><section class="travel" id="recomendaciones"><div class="section"><div class="section-heading"><p data-i="travelKicker">Información práctica</p><h2 data-i="travelTitle">Cómo llegar y alojarse</h2></div><div class="venue-grid travel-layout"><article class="venue"><div class="type">En avión</div><h3>Aeropuerto de Alicante-Elche (ALC)</h3><p>El aeropuerto más cercano es el de Alicante-Elche Miguel Hernández. Desde allí podéis llegar a Sant Joan d'Alacant en taxi, coche o transporte público.</p></article><article class="venue"><div class="type">En coche</div><h3>Cómo llegar al recinto</h3><p>Buscad Los Jardines de Abril, en Sant Joan d'Alacant, en vuestro navegador. Añadiremos información de aparcamiento cuando esté confirmada.</p></article><article class="venue"><div class="type">Alojamiento</div><h3>Dónde alojarse</h3><p>Podéis buscar alojamiento en Sant Joan d'Alacant, Playa de San Juan o Alicante. Más adelante añadiremos recomendaciones concretas.</p></article></div><div class="wedding-hotel-ending"><p class="wedding-updates" data-es="Iremos actualizando esta página con nueva información y novedades sobre la boda. ¡Estad atentos!" data-pt="Vamos atualizar esta página com novas informações e novidades sobre o casamento. Fiquem atentos!">Iremos actualizando esta página con nueva información y novedades sobre la boda. ¡Estad atentos!</p><div class="wedding-thanks"><div class="wedding-thanks-text"><h2 data-es="¡Gracias!" data-pt="Obrigado!">¡Gracias!</h2><p data-es="¡Os esperamos el 28 de agosto de 2027 en Sant Joan d'Alacant!" data-pt="Esperamos por vocês no dia 28 de agosto de 2027 em Sant Joan d'Alacant!">¡Os esperamos el 28 de agosto de 2027 en Alicante!</p><span aria-hidden="true" class="wedding-heart">♡</span></div></div></div></div></section>
 <section class="section" id="asistencia">
