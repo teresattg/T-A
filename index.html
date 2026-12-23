@@ -1070,13 +1070,46 @@ img,picture,video,.motif,.event-motif,.azulejo-frieze,body::before{
 }
 </style>
 
+
+<style id="text-only-cover-reset">
+#inicio.hero{
+  min-height:88vh!important;height:auto!important;padding:0!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  background:#f4eee4!important;background-image:none!important;overflow:hidden!important;
+}
+#inicio .cover-typography{
+  position:relative!important;z-index:2!important;width:100%!important;max-width:none!important;
+  padding:clamp(100px,18vh,190px) 20px!important;margin:0 auto!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:center!important;text-align:center!important;text-shadow:none!important;
+}
+#inicio .cover-names{
+  position:static!important;transform:none!important;width:auto!important;
+  margin:0 auto 22px!important;color:#895a3b!important;
+  font-family:'Allura',cursive!important;font-size:clamp(64px,9vw,112px)!important;
+  font-weight:400!important;font-style:normal!important;line-height:1.05!important;
+  letter-spacing:0!important;text-shadow:none!important;white-space:normal!important;
+}
+#inicio .cover-date{
+  display:block!important;margin:0 auto!important;padding:0!important;
+  color:#895a3b!important;font-family:'Allura',cursive!important;
+  font-size:clamp(30px,3.8vw,46px)!important;font-weight:400!important;
+  line-height:1.2!important;text-align:center!important;text-shadow:none!important;
+}
+#inicio .cover-watercolor-wrap,#inicio .cover-watercolor-image,#inicio .cover-bougainvillea{
+  display:none!important;background-image:none!important;
+}
+@media(max-width:700px){
+ #inicio.hero{min-height:78svh!important}
+ #inicio .cover-typography{padding:110px 18px!important}
+ #inicio .cover-names{font-size:clamp(54px,13vw,78px)!important}
+ #inicio .cover-date{font-size:clamp(28px,7vw,36px)!important}
+}
+</style>
+
 </head><body><div aria-hidden="true" class="azulejo-frieze"></div><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
-  <img class="cover-bougainvillea" src="buganvilla-portada.svg" alt="" aria-hidden="true"/>
   <div class="cover-typography" aria-label="Teresa y Alberto. Sábado, 28 de agosto de 2027.">
-    <div class="cover-watercolor-wrap">
-      <h1 class="cover-names">Teresa y Alberto</h1>
-      <img class="cover-watercolor-image" src="Pareja en la cima frente al mar.png" alt="Ilustración en acuarela de Teresa y Alberto en la cima frente al mar"/>
-    </div>
+    <h1 class="cover-names">Teresa y Alberto</h1>
     <p class="cover-date">Sábado, 28 de agosto de 2027</p>
   </div>
 </section><section class="section" id="cuenta"><div class="section-heading"><p data-i="until">Nos vemos el</p><h2 data-i="countTitle">La cuenta atrás</h2></div><div class="count"><div><strong id="days">—</strong><span data-i="days">Días</span></div><div><strong id="hours">—</strong><span data-i="hours">Horas</span></div><div><strong id="minutes">—</strong><span data-i="minutes">Minutos</span></div><div><strong id="seconds">00</strong><span data-i="seconds">Segundos</span></div></div></section><section class="program" id="programa"><div class="program-inner"><div class="section-heading"><p data-i="day">Sábado, 28 de agosto de 2027</p><h2 data-i="programTitle">El programa</h2></div><p class="program-intro">Toda la boda se desarrollará en la finca Jardines de Abril.</p><div class="timeline"><div class="event"><time>18:00h</time><div><h3>Ceremonia</h3></div></div><div class="event"><time>19:00h</time><div><h3>Coctel</h3></div></div><div class="event"><time>21:00h</time><div><h3>Banquete</h3></div></div><div class="event"><time>22:00</time><div><h3>Baile</h3></div></div><div class="event"><time>03:00</time><div><h3>Final de fiesta</h3></div></div></div></div></section><section class="section" id="lugares"><div class="section-heading"><p data-i="where">Ceremonia, cóctel, banquete y fiesta</p><h2 data-i="placesTitle">El lugar</h2></div><div class="venue-grid"><article class="venue"><div class="type">Toda la celebración</div><h3>Los Jardines de Abril</h3><address>Sant Joan d'Alacant · Alicante · España</address><a href="https://www.google.com/maps/search/?api=1&amp;query=Los+Jardines+de+Abril+Sant+Joan+d%27Alacant" rel="noopener" target="_blank">Ver en el mapa</a></article></div></section><section class="section map-section" id="mapa"><div class="section-heading"><p data-i="mapKicker">Para orientaros</p><h2 data-i="mapTitle">Mapa de la boda</h2><p data-i="mapIntro">Todos los momentos de la boda tendrán lugar en Los Jardines de Abril.</p></div><div aria-label="Mapa de Google Maps de la Playa de San Juan" id="wedding-map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Los%20Jardines%20de%20Abril%20Sant%20Joan%20d%27Alacant&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed" style="position:absolute;top:-66px;left:0;width:100%;height:calc(100% + 66px);border:0;display:block" title="Los Jardines de Abril · Sant Joan d'Alacant"></iframe></div></section><section class="travel" id="recomendaciones"><div class="section"><div class="section-heading"><p data-i="travelKicker">Información práctica</p><h2 data-i="travelTitle">Cómo llegar y alojarse</h2></div><div class="venue-grid travel-layout"><article class="venue"><div class="type">En avión</div><h3>Aeropuerto de Alicante-Elche (ALC)</h3><p>El aeropuerto más cercano es el de Alicante-Elche Miguel Hernández. Desde allí podéis llegar a Sant Joan d'Alacant en taxi, coche o transporte público.</p></article><article class="venue"><div class="type">En coche</div><h3>Cómo llegar al recinto</h3><p>Buscad Los Jardines de Abril, en Sant Joan d'Alacant, en vuestro navegador. Añadiremos información de aparcamiento cuando esté confirmada.</p></article><article class="venue"><div class="type">Alojamiento</div><h3>Dónde alojarse</h3><p>Podéis buscar alojamiento en Sant Joan d'Alacant, Playa de San Juan o Alicante. Más adelante añadiremos recomendaciones concretas.</p></article></div><div class="wedding-hotel-ending"><p class="wedding-updates" data-es="Iremos actualizando esta página con nueva información y novedades sobre la boda. ¡Estad atentos!" data-pt="Vamos atualizar esta página com novas informações e novidades sobre o casamento. Fiquem atentos!">Iremos actualizando esta página con nueva información y novedades sobre la boda. ¡Estad atentos!</p><div class="wedding-thanks"><div class="wedding-thanks-text"><h2 data-es="¡Gracias!" data-pt="Obrigado!">¡Gracias!</h2><p data-es="¡Os esperamos el 28 de agosto de 2027 en Sant Joan d'Alacant!" data-pt="Esperamos por vocês no dia 28 de agosto de 2027 em Sant Joan d'Alacant!">¡Os esperamos el 28 de agosto de 2027 en Alicante!</p><span aria-hidden="true" class="wedding-heart">♡</span></div></div></div></div></section>
