@@ -965,6 +965,35 @@ img,picture,video,.motif,.event-motif,.azulejo-frieze,body::before{
 }
 </style>
 
+
+<style id="cover-watercolor-soft-edges-translucent">
+#inicio .cover-watercolor-wrap{
+  overflow:visible!important;
+  border-radius:42px!important;
+}
+#inicio img.cover-watercolor-image{
+  opacity:.76!important;
+  border-radius:42px!important;
+  -webkit-mask-image:radial-gradient(ellipse 78% 76% at 50% 50%,
+    rgba(0,0,0,.76) 48%,
+    rgba(0,0,0,.64) 62%,
+    rgba(0,0,0,.38) 76%,
+    rgba(0,0,0,.14) 88%,
+    transparent 100%)!important;
+  mask-image:radial-gradient(ellipse 78% 76% at 50% 50%,
+    rgba(0,0,0,.76) 48%,
+    rgba(0,0,0,.64) 62%,
+    rgba(0,0,0,.38) 76%,
+    rgba(0,0,0,.14) 88%,
+    transparent 100%)!important;
+}
+@media(max-width:700px){
+ #inicio .cover-watercolor-wrap,
+ #inicio img.cover-watercolor-image{border-radius:28px!important}
+ #inicio img.cover-watercolor-image{opacity:.76!important}
+}
+</style>
+
 </head><body><div aria-hidden="true" class="azulejo-frieze"></div><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <img class="cover-bougainvillea" src="buganvilla-portada.svg" alt="" aria-hidden="true"/>
   <div class="cover-typography" aria-label="Teresa y Alberto. Sábado, 28 de agosto de 2027.">
