@@ -759,6 +759,53 @@ html,body,body *{
 }
 </style>
 
+
+<style id="smaller-photos-soft-faded-edges">
+/* Fotografías algo más contenidas, con bordes que se funden suavemente */
+#inicio .cover-photo-wrap{
+  inset:4.5%!important;
+  width:91%!important;
+  height:91%!important;
+  left:4.5%!important;
+  top:4.5%!important;
+  border-radius:2px!important;
+  background:transparent!important;
+}
+#inicio .cover-photo{
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  -webkit-mask-image:radial-gradient(ellipse 76% 76% at 50% 50%,#000 55%,rgba(0,0,0,.88) 72%,rgba(0,0,0,.35) 88%,transparent 100%)!important;
+  mask-image:radial-gradient(ellipse 76% 76% at 50% 50%,#000 55%,rgba(0,0,0,.88) 72%,rgba(0,0,0,.35) 88%,transparent 100%)!important;
+}
+#cuenta.section::before,
+#programa.program::before{
+  background-size:min(88vw,1180px) auto!important;
+  background-repeat:no-repeat!important;
+  background-position:center center!important;
+  -webkit-mask-image:radial-gradient(ellipse 78% 76% at 50% 50%,#000 54%,rgba(0,0,0,.86) 72%,rgba(0,0,0,.30) 90%,transparent 100%)!important;
+  mask-image:radial-gradient(ellipse 78% 76% at 50% 50%,#000 54%,rgba(0,0,0,.86) 72%,rgba(0,0,0,.30) 90%,transparent 100%)!important;
+}
+#cuenta.section::before{opacity:.82!important}
+#programa.program::before{opacity:.72!important}
+.preboda img,
+.hero-art img,
+.art-strip img{
+  display:block!important;
+  width:88%!important;
+  max-width:88%!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  -webkit-mask-image:radial-gradient(ellipse 82% 82% at 50% 50%,#000 58%,rgba(0,0,0,.85) 76%,transparent 100%)!important;
+  mask-image:radial-gradient(ellipse 82% 82% at 50% 50%,#000 58%,rgba(0,0,0,.85) 76%,transparent 100%)!important;
+}
+@media(max-width:700px){
+  #inicio .cover-photo-wrap{inset:3%!important;width:94%!important;height:94%!important;left:3%!important;top:3%!important}
+  #cuenta.section::before,#programa.program::before{background-size:96vw auto!important}
+  .preboda img,.hero-art img,.art-strip img{width:94%!important;max-width:94%!important}
+}
+</style>
+
 </head><body><div aria-hidden="true" class="azulejo-frieze"></div><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-typography" aria-label="T y A. Boda de Teresa y Alberto. 28 de agosto de 2027. Sant Joan d'Alacant.">
     <div class="cover-initials">T<span>&amp;</span>A</div>
