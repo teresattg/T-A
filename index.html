@@ -514,21 +514,26 @@ button,.submit,.venue a{font-family:'Kalam',cursive!important;font-size:16px!imp
  #inicio .cover-date{font-size:21px!important}
 }
 </style><style id="cover-photo-layout">
-#inicio.hero{padding:34px 14px 54px!important}
-#inicio .cover-typography{max-width:1180px!important;position:relative}
-#inicio .cover-initials{margin-bottom:4px}
-#inicio .cover-kicker{margin:2px 0 -2px!important;position:relative;z-index:3}
-#inicio .cover-names{position:relative;z-index:3;margin:0 auto -62px!important;padding-top:0;text-shadow:0 1px 9px rgba(248,242,226,.9),0 0 18px rgba(248,242,226,.75)}
-#inicio .cover-photo-wrap{width:min(100%,1040px);height:clamp(420px,55vw,650px);margin:0 auto -66px;position:relative;z-index:1;overflow:hidden;background:transparent}
-#inicio .cover-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 45%;opacity:.9;-webkit-mask-image:radial-gradient(ellipse 82% 76% at 50% 48%,#000 58%,rgba(0,0,0,.94) 72%,transparent 100%);mask-image:radial-gradient(ellipse 82% 76% at 50% 48%,#000 58%,rgba(0,0,0,.94) 72%,transparent 100%)}
-#inicio .cover-flourish{position:relative;z-index:3;margin:0 auto 4px!important;text-shadow:0 1px 8px rgba(248,242,226,.9)}
-#inicio .cover-date,#inicio .cover-place{position:relative;z-index:3;margin:0 auto!important;text-shadow:0 1px 9px rgba(248,242,226,.95),0 0 16px rgba(248,242,226,.8)}
-#inicio .cover-date{margin-top:-2px!important}
+#inicio.hero{position:relative;isolation:isolate;min-height:min(850px,calc(100vh - 70px));padding:70px 20px 76px!important;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#5d5145!important}
+#inicio .cover-typography{position:relative;z-index:2;width:min(100%,1100px);max-width:1100px!important;margin:auto;padding:32px 18px;color:#fff9ed;text-align:center;text-shadow:0 2px 18px rgba(30,24,18,.38)}
+#inicio .cover-photo-wrap{position:absolute;inset:0;z-index:-2;width:100%;height:100%;max-width:none;margin:0;overflow:hidden;background:#756252}
+#inicio .cover-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 42%;opacity:.78;-webkit-mask-image:none;mask-image:none}
+#inicio.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(42,34,27,.43),rgba(67,51,39,.32) 48%,rgba(38,32,26,.48));pointer-events:none}
+#inicio .cover-initials{font-family:'Kalam',cursive!important;font-size:clamp(34px,5vw,58px);color:#fff7e8;margin:0 auto 18px}
+#inicio .cover-kicker{font-size:clamp(12px,1.3vw,16px);letter-spacing:.28em;text-transform:uppercase;color:#f5e4bd;margin:0 auto 18px!important}
+#inicio .cover-names{font-family:'Kalam',cursive!important;font-size:clamp(52px,9vw,112px)!important;line-height:1.04!important;color:#fffaf0!important;margin:0 auto 24px!important;text-shadow:0 3px 22px rgba(0,0,0,.32)}
+#inicio .cover-names em{font-size:.68em;color:#f1d9a8;margin:0 .14em}
+#inicio .cover-flourish{color:#f1d9a8;font-size:34px;margin:12px auto!important}
+#inicio .cover-date,#inicio .cover-place{color:#fff8e9!important;text-shadow:0 2px 12px rgba(0,0,0,.35);margin:8px auto!important}
+#inicio .cover-date{font-size:clamp(19px,2.2vw,27px);letter-spacing:.04em}
+#inicio .cover-place{font-size:clamp(15px,1.7vw,21px)}
 @media(max-width:600px){
-#inicio.hero{padding:26px 8px 40px!important}
-#inicio .cover-names{margin-bottom:-44px!important}
-#inicio .cover-photo-wrap{width:112%;max-width:none;height:clamp(390px,112vw,520px);margin:0 -6% -50px}
-#inicio .cover-photo{object-position:center 45%;opacity:.88;-webkit-mask-image:radial-gradient(ellipse 86% 76% at 50% 48%,#000 54%,rgba(0,0,0,.9) 70%,transparent 100%);mask-image:radial-gradient(ellipse 86% 76% at 50% 48%,#000 54%,rgba(0,0,0,.9) 70%,transparent 100%)}
+#inicio.hero{min-height:calc(88vh - 55px);padding:50px 12px 58px!important}
+#inicio .cover-photo{object-position:center 42%;opacity:.72}
+#inicio .cover-typography{padding:24px 8px}
+#inicio .cover-initials{margin-bottom:14px}
+#inicio .cover-names{font-size:clamp(44px,13vw,68px)!important;margin-bottom:18px!important}
+#inicio .cover-kicker{letter-spacing:.2em}
 }
 </style><style id="bougainvillea-cover">
 #inicio.hero{position:relative;isolation:isolate;overflow:hidden;background-color:#f4ead8!important;background-image:radial-gradient(ellipse at 12% 18%,rgba(216,183,145,.18),transparent 42%),radial-gradient(ellipse at 82% 76%,rgba(205,174,136,.16),transparent 44%),url("buganvilla-portada.svg")!important;background-repeat:no-repeat!important;background-size:auto,auto,min(46vw,500px)!important;background-position:center,center,right top!important}
