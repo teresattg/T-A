@@ -859,12 +859,67 @@ img,picture,video,.motif,.event-motif,.azulejo-frieze,body::before{
 }
 </style>
 
+
+<style id="cover-watercolor-with-title">
+#inicio.hero{
+  background:#f4eee4!important;
+  background-image:none!important;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+#inicio .cover-typography{
+  position:relative!important;
+  z-index:2!important;
+  width:min(100%,1000px)!important;
+  margin:0 auto!important;
+  padding:clamp(34px,6vh,70px) 20px!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  text-align:center!important;
+}
+#inicio .cover-watercolor-wrap{
+  display:block!important;
+  width:min(680px,82vw)!important;
+  margin:clamp(12px,2.4vh,28px) auto!important;
+  line-height:0!important;
+  background:transparent!important;
+}
+#inicio img.cover-watercolor-image{
+  display:block!important;
+  visibility:visible!important;
+  width:100%!important;
+  height:auto!important;
+  max-height:46vh!important;
+  object-fit:contain!important;
+  margin:0 auto!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  border:0!important;
+}
+#inicio .cover-initials,
+#inicio .cover-kicker,
+#inicio .cover-names,
+#inicio .cover-flourish,
+#inicio .cover-date,
+#inicio .cover-place{
+  color:#F6EBD8!important;
+}
+@media(max-width:700px){
+  #inicio .cover-typography{padding:34px 14px!important}
+  #inicio .cover-watercolor-wrap{width:min(94vw,560px)!important;margin:12px auto!important}
+  #inicio img.cover-watercolor-image{max-height:38vh!important}
+}
+</style>
+
 </head><body><div aria-hidden="true" class="azulejo-frieze"></div><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-typography" aria-label="T y A. Boda de Teresa y Alberto. 28 de agosto de 2027. Sant Joan d'Alacant.">
     <div class="cover-initials">T<span>&amp;</span>A</div>
     <div class="cover-kicker">Boda de</div>
     <h1 class="cover-names"><span>Teresa</span><em>y</em><span>Alberto</span></h1>
-    <div class="cover-photo-wrap"><img class="cover-photo" src="033e4f3f-a3f9-481a-a4ee-3f5e2c427d28_Original%20(1).JPG" alt="Teresa y Alberto"/></div>
+    <div class="cover-watercolor-wrap"><img class="cover-watercolor-image" src="Pareja en la cima frente al mar.png" alt="Ilustración en acuarela de Teresa y Alberto en la cima frente al mar"/></div>
     <div class="cover-flourish" aria-hidden="true">❧</div>
     <p class="cover-date">28 de agosto de 2027</p>
     <p class="cover-place">Sant Joan d'Alacant</p>
