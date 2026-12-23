@@ -806,6 +806,29 @@ html,body,body *{
 }
 </style>
 
+
+<style id="rsvp-engagement-photo">
+#asistencia .rsvp-photo-wrap{
+  width:min(68%,560px);
+  height:clamp(230px,34vw,390px);
+  margin:0 auto 42px;
+  overflow:hidden;
+  position:relative;
+}
+#asistencia .rsvp-photo{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 48%;
+  -webkit-mask-image:radial-gradient(ellipse 78% 78% at 50% 50%,#000 55%,rgba(0,0,0,.88) 72%,rgba(0,0,0,.3) 90%,transparent 100%);
+  mask-image:radial-gradient(ellipse 78% 78% at 50% 50%,#000 55%,rgba(0,0,0,.88) 72%,rgba(0,0,0,.3) 90%,transparent 100%);
+}
+@media(max-width:700px){
+ #asistencia .rsvp-photo-wrap{width:90%;height:280px;margin-bottom:30px}
+}
+</style>
+
 </head><body><div aria-hidden="true" class="azulejo-frieze"></div><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-typography" aria-label="T y A. Boda de Teresa y Alberto. 28 de agosto de 2027. Sant Joan d'Alacant.">
     <div class="cover-initials">T<span>&amp;</span>A</div>
@@ -823,6 +846,7 @@ html,body,body *{
     <h2>Confirmación de asistencia</h2>
     <p>Por favor, confirma la asistencia de todas las personas de tu grupo en un único formulario.</p>
   </div>
+  <div class="rsvp-photo-wrap"><img class="rsvp-photo" src="95428EC7-459B-470D-8A56-C725EBF0AD99.JPG" alt="Teresa y Alberto celebrando su compromiso"/></div>
   <div class="rsvp">
     <form id="wedding-rsvp-form">
       <div class="form-grid">
