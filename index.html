@@ -569,6 +569,41 @@ body>header,body>main,body>footer{position:relative;z-index:1}
 }
 #inicio .cover-names em{font-weight:300!important;color:#c5a36a!important}
 </style>
+
+<style id="countdown-kayak-photo">
+#cuenta.section{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:hidden!important;
+  background:#d8d0c0!important;
+}
+#cuenta.section::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-2;
+  background-image:url("32c0488f-774d-49e6-abca-43e3e1a2a9e0.jpg");
+  background-size:cover;
+  background-position:center 48%;
+  opacity:.46;
+}
+#cuenta.section::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(180deg,rgba(223,208,184,.46),rgba(223,208,184,.62));
+  pointer-events:none;
+}
+#cuenta .section-heading,#cuenta .count{position:relative;z-index:1}
+#cuenta .section-heading h2,#cuenta .section-heading p,#cuenta .count strong,#cuenta .count span{
+  text-shadow:0 1px 9px rgba(255,250,240,.72);
+}
+@media(max-width:600px){
+ #cuenta.section::before{background-position:center 44%;opacity:.4}
+ #cuenta.section::after{background:rgba(223,208,184,.58)}
+}
+</style>
 </head><body><div aria-hidden="true" class="azulejo-frieze"></div><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-typography" aria-label="T y A. Boda de Teresa y Alberto. 28 de agosto de 2027. Sant Joan d'Alacant.">
     <div class="cover-initials">T<span>&amp;</span>A</div>
