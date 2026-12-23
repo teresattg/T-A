@@ -1227,6 +1227,54 @@ body > header .nav > .links a:last-child{border-right:0!important;padding-right:
  body > header .nav > .links a{font-size:clamp(10px,2.4vw,14px)!important;padding:3px 6px!important;border-right-width:1px!important;letter-spacing:0!important}
 }
 </style>
+
+<style id="wedding-navigation-compact-no-flowers">
+header{
+ position:sticky!important;top:0!important;z-index:50!important;
+ width:100%!important;height:72px!important;min-height:72px!important;
+ background:#f7ead9!important;border:0!important;box-shadow:none!important;
+ backdrop-filter:none!important;overflow:hidden!important;
+}
+header::before,header::after{display:none!important;content:none!important;background:none!important}
+body > header > nav.nav{
+ width:100%!important;max-width:none!important;height:72px!important;min-height:72px!important;
+ margin:0!important;padding:0 4%!important;
+ display:grid!important;grid-template-columns:30% 70%!important;
+ align-items:center!important;gap:0!important;
+}
+body > header .nav > a.mark{
+ font-family:'Allura',cursive!important;font-size:53px!important;font-weight:400!important;
+ line-height:.85!important;letter-spacing:0!important;color:#75452f!important;
+ text-decoration:none!important;text-shadow:none!important;
+}
+body > header .nav > a.mark .amp{color:#75452f!important;margin:0 .035em!important}
+body > header .nav > .links{
+ display:flex!important;align-items:center!important;justify-content:flex-end!important;
+ gap:0!important;flex-wrap:nowrap!important;width:100%!important;
+}
+body > header .nav > .links a{
+ font-family:'Cormorant Garamond',serif!important;
+ font-size:clamp(15px,1.45vw,22px)!important;font-weight:600!important;
+ line-height:1!important;letter-spacing:.045em!important;color:#70412d!important;
+ text-decoration:none!important;text-transform:uppercase!important;white-space:nowrap!important;
+ padding:3px clamp(9px,1.25vw,18px)!important;
+ border:0!important;border-right:2px solid #d77f8b!important;
+}
+body > header .nav > .links a:last-child{border-right:0!important;padding-right:0!important}
+@media(max-width:700px){
+ header{height:68px!important;min-height:68px!important}
+ body > header > nav.nav{
+  height:68px!important;min-height:68px!important;padding:4px 9px!important;
+  grid-template-columns:25% 75%!important;
+ }
+ body > header .nav > a.mark{font-size:41px!important}
+ body > header .nav > .links{justify-content:flex-end!important}
+ body > header .nav > .links a{
+  font-size:clamp(9px,2.25vw,13px)!important;padding:2px 5px!important;
+  border-right-width:1px!important;letter-spacing:0!important;
+ }
+}
+</style>
 </head><body><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-invitation-image-wrap">
     <img class="cover-invitation-image" src="Invitación de boda en acuarela floral.png" alt="Invitación de boda en acuarela floral"/>
