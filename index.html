@@ -829,6 +829,22 @@ html,body,body *{
 }
 </style>
 
+
+<style id="remove-all-website-images">
+/* Reinicio visual: se retiran todas las fotografías y decoraciones gráficas */
+img,picture,video,.motif,.event-motif,.azulejo-frieze,body::before{
+  display:none!important;
+  content:none!important;
+}
+*,*::before,*::after{
+  background-image:none!important;
+}
+#inicio .cover-photo-wrap,
+#asistencia .rsvp-photo-wrap{
+  display:none!important;
+}
+</style>
+
 </head><body><div aria-hidden="true" class="azulejo-frieze"></div><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-typography" aria-label="T y A. Boda de Teresa y Alberto. 28 de agosto de 2027. Sant Joan d'Alacant.">
     <div class="cover-initials">T<span>&amp;</span>A</div>
