@@ -994,6 +994,82 @@ img,picture,video,.motif,.event-motif,.azulejo-frieze,body::before{
 }
 </style>
 
+
+<style id="cover-composition-match-approved-watercolor">
+#inicio.hero{
+  min-height:100vh!important;
+  height:auto!important;
+  padding:0!important;
+  background:#f7f0e6!important;
+  overflow:hidden!important;
+}
+#inicio .cover-typography{
+  width:100%!important;
+  max-width:none!important;
+  padding:clamp(34px,5vh,64px) 0 42px!important;
+  gap:0!important;
+}
+#inicio .cover-watercolor-wrap{
+  width:calc(100vw - 10cm)!important;
+  max-width:none!important;
+  margin:0 auto!important;
+  position:relative!important;
+  line-height:0!important;
+}
+#inicio img.cover-watercolor-image{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  opacity:.72!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  -webkit-mask-image:radial-gradient(ellipse 76% 75% at 50% 50%,#000 38%,rgba(0,0,0,.92) 53%,rgba(0,0,0,.62) 67%,rgba(0,0,0,.24) 82%,transparent 100%)!important;
+  mask-image:radial-gradient(ellipse 76% 75% at 50% 50%,#000 38%,rgba(0,0,0,.92) 53%,rgba(0,0,0,.62) 67%,rgba(0,0,0,.24) 82%,transparent 100%)!important;
+  -webkit-mask-size:100% 100%!important;
+  mask-size:100% 100%!important;
+  filter:saturate(.88)!important;
+}
+#inicio .cover-names{
+  top:12%!important;
+  color:#895a3b!important;
+  font-family:'Allura',cursive!important;
+  font-size:clamp(52px,6.6vw,88px)!important;
+  line-height:1.04!important;
+  text-shadow:0 1px 2px rgba(255,249,239,.45)!important;
+  width:92%!important;
+}
+#inicio .cover-date{
+  display:block!important;
+  margin:8px auto 0!important;
+  color:#895a3b!important;
+  font-family:'Allura',cursive!important;
+  font-size:clamp(30px,3.2vw,43px)!important;
+  line-height:1.2!important;
+  font-weight:400!important;
+  text-shadow:none!important;
+}
+#inicio .cover-bougainvillea{
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  opacity:.95!important;
+  z-index:1!important;
+}
+@media(max-width:700px){
+  #inicio.hero{min-height:88svh!important}
+  #inicio .cover-typography{padding:30px 0 32px!important}
+  #inicio .cover-watercolor-wrap{width:calc(100vw - 2cm)!important}
+  #inicio img.cover-watercolor-image{opacity:.72!important}
+  #inicio .cover-names{top:13%!important;font-size:clamp(38px,8.5vw,58px)!important;width:94%!important}
+  #inicio .cover-date{font-size:clamp(26px,6vw,34px)!important;margin-top:4px!important}
+  #inicio .cover-bougainvillea{object-fit:contain!important;opacity:.9!important}
+}
+</style>
+
 </head><body><div aria-hidden="true" class="azulejo-frieze"></div><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <img class="cover-bougainvillea" src="buganvilla-portada.svg" alt="" aria-hidden="true"/>
   <div class="cover-typography" aria-label="Teresa y Alberto. Sábado, 28 de agosto de 2027.">
