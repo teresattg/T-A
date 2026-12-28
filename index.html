@@ -2142,6 +2142,30 @@ header .nav>a.mark .amp{
 }
 </style>
 
+<style id="cover-title-type-refinement">
+/* Refine the cover lettering and give the ampersand its own clear treatment. */
+#envelope-gateway.is-open .envelope-address span{
+  font-size:clamp(32px,6.2vw,43px)!important;
+  letter-spacing:.015em!important;
+  white-space:nowrap!important;
+}
+#envelope-gateway.is-open .envelope-address .cover-amp{
+  display:inline-block!important;
+  margin:0 .12em!important;
+  font-family:'Italiana','Cormorant Garamond',serif!important;
+  font-size:1.08em!important;
+  font-style:normal!important;
+  font-weight:400!important;
+  line-height:1!important;
+  color:#a9823d!important;
+  vertical-align:-.025em!important;
+}
+@media(max-width:600px){
+  #envelope-gateway.is-open .envelope-address span{
+    font-size:clamp(29px,8vw,38px)!important;
+  }
+}
+</style>
 </head><body>
 <div class="envelope-gateway" id="envelope-gateway">
   <div class="envelope-scene">
@@ -2152,7 +2176,7 @@ header .nav>a.mark .amp{
       <div class="envelope-right-fold"></div>
       <div class="envelope-bottom-fold"></div>
       <div class="envelope-flap"></div>
-      <div class="envelope-address"><span>Teresa &amp; Alberto</span><small>28 · 08 · 2027</small></div>
+      <div class="envelope-address"><span>Teresa <i class="cover-amp">&amp;</i> Alberto</span><small>28 · 08 · 2027</small></div>
       <button class="envelope-seal" id="envelope-open" type="button" aria-label="Abrir el sobre"><span class="seal-monogram">T&amp;A</span></button>
     </div>
     <button class="envelope-enter" id="envelope-enter" type="button" hidden>Entrar en nuestra boda</button>
