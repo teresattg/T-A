@@ -2169,20 +2169,26 @@ header .nav>a.mark .amp{
 </style>
 
 <style id="cover-paper-edge-removal">
-#envelope-gateway .envelope-card{background:#aeb8a4!important}
+/* Fotografía de portada: sin marco blanco y con bordes fundidos en verde salvia */
+#envelope-gateway .envelope-card{
+  background:#aeb8a4!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  overflow:hidden!important;
+}
 #envelope-gateway .envelope-card img{
+  display:block!important;
+  width:100%!important;height:100%!important;
+  object-fit:contain!important;
   background:transparent!important;
   border:0!important;outline:0!important;box-shadow:none!important;
-}
-@media(max-width:600px){
-  #envelope-gateway .envelope-card img{
-    -webkit-mask-image:radial-gradient(ellipse 77% 74% at 50% 49%,
-      #000 41%,rgba(0,0,0,.97) 53%,rgba(0,0,0,.78) 66%,
-      rgba(0,0,0,.42) 81%,rgba(0,0,0,.12) 92%,transparent 100%)!important;
-    mask-image:radial-gradient(ellipse 77% 74% at 50% 49%,
-      #000 41%,rgba(0,0,0,.97) 53%,rgba(0,0,0,.78) 66%,
-      rgba(0,0,0,.42) 81%,rgba(0,0,0,.12) 92%,transparent 100%)!important;
-  }
+  -webkit-mask-image:radial-gradient(ellipse 83% 82% at 50% 49%,
+    #000 48%,rgba(0,0,0,.98) 59%,rgba(0,0,0,.86) 70%,
+    rgba(0,0,0,.58) 81%,rgba(0,0,0,.24) 91%,transparent 100%)!important;
+  mask-image:radial-gradient(ellipse 83% 82% at 50% 49%,
+    #000 48%,rgba(0,0,0,.98) 59%,rgba(0,0,0,.86) 70%,
+    rgba(0,0,0,.58) 81%,rgba(0,0,0,.24) 91%,transparent 100%)!important;
 }
 </style>
 
