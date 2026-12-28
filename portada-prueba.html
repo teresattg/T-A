@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#aebba7">
+<title>Invitación · Teresa y Alberto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sage:#aebba7;--sage-light:#cbd4c4;--sage-mid:#b9c5b2;--sage-dark:#8f9f87;--paper:#fbf8ef;--ink:#6e6657;--gold:#a9823d}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:'Cormorant Garamond',Georgia,serif;color:var(--ink)}
+body{min-height:100svh;background:radial-gradient(ellipse at 50% 35%,#e9e6d9 0,#f4f0e7 65%,#e8e2d5 100%);display:grid;place-items:center;overflow-x:hidden}
+.scene{width:100%;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 16px 24px;text-align:center}
+.envelope{position:relative;width:min(440px,100vw);height:min(700px,82svh);min-height:520px;overflow:hidden;isolation:isolate;background:var(--sage);box-shadow:0 18px 55px #4c554033}
+.texture{position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse at 50% 30%,#c2cbb9 0,#aebba7 62%,#9eae96 100%)}
+.texture:after{content:"";position:absolute;inset:0;opacity:.13;background:repeating-linear-gradient(0deg,#fff 0,#fff 1px,transparent 1px,transparent 4px)}
+.card{position:absolute;z-index:1;left:6%;top:7%;width:88%;height:86%;padding:8px;background:var(--paper);box-shadow:0 8px 26px #35402d35;opacity:0;transform:translateY(12%) scale(.97);transition:opacity .8s ease,transform 1.15s cubic-bezier(.2,.75,.2,1)}
+.card img{display:block;width:100%;height:100%;object-fit:contain}
+.fold{position:absolute;inset:0;pointer-events:none;transition:opacity .7s ease}
+.left{z-index:2;background:linear-gradient(115deg,#c7d0c0,#a7b49f);clip-path:polygon(0 0,50% 50%,0 100%)}
+.right{z-index:2;background:linear-gradient(245deg,#d0d8c9,#a4b19b);clip-path:polygon(100% 0,50% 50%,100% 100%)}
+.bottom{z-index:3;background:linear-gradient(0deg,#93a287,#c1cbbb);clip-path:polygon(0 100%,50% 50%,100% 100%)}
+.flap{z-index:4;background:linear-gradient(180deg,#d2dacb,#b9c6b1);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.address{position:absolute;z-index:5;left:0;right:0;bottom:9%;display:flex;flex-direction:column;gap:4px;color:#f8f4e9;text-shadow:0 1px 3px #59634e66;transition:opacity .3s ease}
+.address strong{font-size:clamp(27px,7vw,36px);font-weight:500;letter-spacing:.04em}
+.address span{font:600 10px 'Nunito Sans',sans-serif;letter-spacing:.28em}
+.seal{position:absolute;z-index:6;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border:0;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#c7a86c,#96733d 68%,#76603d);box-shadow:inset 0 2px 5px #fff9,0 5px 13px #414b3c55;color:#fff8e9;cursor:pointer}
+.seal:before,.seal:after{content:"";position:absolute;border:1px solid #f5f0df88;border-radius:50%}
+.seal:before{inset:7px}.seal:after{inset:13px}
+.seal span{font-size:22px;letter-spacing:.06em}
+.instruction{font-style:italic;font-size:21px;margin:20px 10px 12px}
+.enter{border:1px solid var(--gold);background:transparent;color:#806044;padding:13px 28px;font:600 11px 'Nunito Sans',sans-serif;letter-spacing:.15em;text-transform:uppercase;text-decoration:none}
+.envelope.is-open .flap{transform:rotateX(180deg)}
+.envelope.is-open .card{opacity:1;transform:translateY(-3%) scale(1);z-index:7}
+.envelope.is-open .left,.envelope.is-open .right,.envelope.is-open .bottom,.envelope.is-open .address{opacity:0}
+.seal.is-hidden{opacity:0;pointer-events:none;transform:translate(-50%,-50%) scale(.65);transition:all .35s ease}
+.enter[hidden]{display:none}
+@media(max-width:600px){.scene{padding:0 0 18px}.envelope{width:100vw;height:100svh;min-height:0;max-height:900px}.address{bottom:11%}.seal{width:76px;height:76px}.instruction{font-size:19px;margin:15px 12px 10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main class="scene">
+  <div class="envelope" id="envelope">
+    <div class="texture"></div>
+    <div class="card"><img src="Invitación de boda en acuarela floral.png" alt="Invitación de boda en acuarela de Teresa y Alberto"></div>
+    <div class="fold left"></div><div class="fold right"></div><div class="fold bottom"></div><div class="fold flap"></div>
+    <div class="address"><strong>Teresa &amp; Alberto</strong><span>28 · 08 · 2027</span></div>
+    <button class="seal" id="open" type="button" aria-label="Abrir el sobre"><span>T&amp;A</span></button>
+  </div>
+  <p class="instruction">Una invitación especial, hecha para vosotros</p>
+  <a class="enter" id="enter" href="index.html" hidden>Entrar en nuestra boda</a>
+</main>
+<script>
+(function(){
+ const envelope=document.getElementById('envelope');
+ const seal=document.getElementById('open');
+ const enter=document.getElementById('enter');
+ seal.addEventListener('click',function(){
+   if(envelope.classList.contains('is-open'))return;
+   envelope.classList.add('is-open');
+   seal.classList.add('is-hidden');
+   window.setTimeout(function(){enter.hidden=false;},1150);
+ });
+})();
+</script>
+</body>
+</html>
