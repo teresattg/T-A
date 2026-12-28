@@ -1637,6 +1637,25 @@ body.page-scrolled header{transform:translateY(0)!important}
     background-repeat:no-repeat!important;
   }
 }
+
+/* Actividades de mar y naturaleza */
+#guia-alicante .guide-activities{background:#e8e8d6;border-top:1px solid #345b4525;border-bottom:1px solid #345b4525;padding:52px 34px;margin:0 calc((1100px - 100vw)/2) 68px}
+#guia-alicante .guide-activities-inner{max-width:1050px;margin:auto}
+#guia-alicante .guide-activities-heading{text-align:center;max-width:680px;margin:0 auto 30px}
+#guia-alicante .guide-activities-heading h3{font:40px 'Cormorant Garamond',serif;color:#987447;margin:0 0 10px}
+#guia-alicante .guide-activities-heading p{font-size:13px;line-height:1.8;color:#68776c;margin:0}
+#guia-alicante .guide-activity-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#guia-alicante .guide-activity-card{background:#f8f4e5;border:1px solid #A9823D40;border-radius:12px;padding:24px 25px}
+#guia-alicante .guide-activity-card.featured{grid-column:1/-1;display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:center}
+#guia-alicante .guide-activity-card h4{font:27px 'Cormorant Garamond',serif;color:#665344;margin:7px 0 10px}
+#guia-alicante .guide-activity-card p,#guia-alicante .guide-activity-card li{font-size:12px;line-height:1.8;color:#68776c}
+#guia-alicante .guide-activity-card ul{padding-left:18px;margin:10px 0 14px}
+#guia-alicante .guide-activity-number{font-size:10px;letter-spacing:.18em;color:#A9823D}
+#guia-alicante .guide-activity-image{width:100%;height:100%;min-height:235px;object-fit:cover;border-radius:8px}
+#guia-alicante .guide-activity-link{display:inline-block;color:#987447;text-decoration:none;font-size:10px;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid #A9823D88;padding-bottom:4px;margin:4px 12px 0 0}
+#guia-alicante .guide-activity-note{font-size:10px!important;letter-spacing:.05em;color:#987447!important;text-transform:uppercase}
+@media(max-width:760px){#guia-alicante .guide-activities{margin:0 -20px 55px;padding:42px 20px}#guia-alicante .guide-activity-grid{grid-template-columns:1fr}#guia-alicante .guide-activity-card.featured{grid-column:auto;grid-template-columns:1fr;gap:14px}#guia-alicante .guide-activity-image{min-height:190px;max-height:230px}#guia-alicante .guide-activities-heading h3{font-size:34px}}
+
 </style>
 </head><body><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#guia-alicante">Descubre Alicante</a><a href="#dress-code">Dress code</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-invitation-image-wrap">
@@ -1768,6 +1787,58 @@ body.page-scrolled header{transform:translateY(0)!important}
         </article>
     </div>
   </div>
+
+
+  <section class="guide-activities" id="guia-actividades">
+    <div class="guide-activities-inner">
+      <div class="guide-activities-heading">
+        <p class="guide-day-number">Para disfrutar del Mediterráneo</p>
+        <h3>Mar, naturaleza y aventura</h3>
+        <p>Si os apetece algo más que pasear por nuestros pueblos, la costa de Alicante ofrece rincones espectaculares para descubrir el Mediterráneo desde el agua y a pie.</p>
+      </div>
+      <div class="guide-activity-grid">
+        <article class="guide-activity-card">
+          <span class="guide-activity-number">01 · ACTIVIDADES ACUÁTICAS</span>
+          <h4>Descubrir la costa desde el mar</h4>
+          <p>Una forma diferente de disfrutar de nuestras playas y calas, tanto si buscáis un plan tranquilo como una pequeña aventura.</p>
+          <ul>
+            <li><strong>Kayak:</strong> explorar calas y rincones de la costa, especialmente por Jávea y Villajoyosa.</li>
+            <li><strong>Paddle surf:</strong> disfrutar del mar en Playa de San Juan y otras playas de la zona.</li>
+            <li><strong>Snorkel:</strong> descubrir los fondos rocosos y las aguas transparentes de Racó del Conill y otras calas.</li>
+            <li><strong>Paseos en barco:</strong> contemplar la costa y sus paisajes desde otra perspectiva.</li>
+          </ul>
+          <a class="guide-activity-link" href="https://www.google.com/maps/search/?api=1&amp;query=actividades+acuaticas+Alicante" target="_blank" rel="noopener">Explorar actividades ↗</a>
+        </article>
+        <article class="guide-activity-card">
+          <span class="guide-activity-number">03 · NATURALEZA Y MONTAÑA</span>
+          <h4>Paisajes que merece la pena descubrir</h4>
+          <p>Para quienes prefieran caminar y disfrutar de las vistas, hay rutas de diferentes niveles:</p>
+          <ul>
+            <li><strong>Serra Gelada:</strong> senderos panorámicos sobre los acantilados de Benidorm y l'Alfàs del Pi.</li>
+            <li><strong>El Forat de la Serra de Bèrnia:</strong> una ruta de montaña con vistas espectaculares.</li>
+            <li><strong>Puig Campana:</strong> una opción más exigente para amantes de la montaña.</li>
+          </ul>
+          <a class="guide-activity-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rutas+senderismo+Alicante" target="_blank" rel="noopener">Ver rutas ↗</a>
+        </article>
+        <article class="guide-activity-card featured">
+          <img class="guide-activity-image" src="villajoyosa.png" alt="Costa y paisaje de Villajoyosa"/>
+          <div>
+            <span class="guide-activity-number">02 · RUTAS JUNTO AL MAR</span>
+            <h4>Colada de la Costa · Villajoyosa</h4>
+            <p>Una ruta preciosa junto a los acantilados, con vistas abiertas al Mediterráneo y pequeñas calas escondidas.</p>
+            <ul>
+              <li><strong>Recorrido:</strong> Playa del Torres – Cala Fonda – Racó del Conill – Torre del Aguiló.</li>
+              <li><strong>Distancia:</strong> aproximadamente 6-8 km, según el itinerario elegido.</li>
+              <li><strong>Duración:</strong> 2-3 horas con paradas.</li>
+              <li><strong>Dificultad:</strong> media-baja, con tramos irregulares.</li>
+            </ul>
+            <p class="guide-activity-note">Un plan para disfrutar sin prisa, hacer fotos y darse un baño.</p>
+            <a class="guide-activity-link" href="https://www.google.com/maps/search/?api=1&amp;query=Playa+del+Torres+Torre+del+Aguilo+Villajoyosa" target="_blank" rel="noopener">Ver recorrido ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
   <div class="guide-no-car">
     <div class="guide-no-car-art"><span>También<br/>sin coche</span></div>
