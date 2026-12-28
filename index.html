@@ -1798,6 +1798,11 @@ body.page-scrolled header{transform:translateY(0)!important}
   position:relative!important;z-index:1!important;visibility:visible!important;
 }
 </style>
+<style id="site-entry-visibility-fix">
+#envelope-gateway.is-entered{display:none!important}
+#inicio.hero{display:flex!important;visibility:visible!important;opacity:1!important}
+#inicio .cover-invitation-image-wrap,#inicio img.cover-invitation-image{visibility:visible!important;opacity:1!important}
+</style>
 </head><body>
 <div class="envelope-gateway" id="envelope-gateway">
   <div class="envelope-scene">
@@ -2153,9 +2158,18 @@ body.page-scrolled header{transform:translateY(0)!important}
    gateway.classList.add('is-open');
    window.setTimeout(function(){enterButton.hidden=false;},1350);
  });
- enterButton.addEventListener('click',function(){
+ function enterSite(event){
+   if(event)event.preventDefault();
    gateway.classList.add('is-entered');
+   gateway.style.setProperty('display','none','important');
+   gateway.style.setProperty('visibility','hidden','important');
+   gateway.style.setProperty('pointer-events','none','important');
    document.body.classList.add('page-scrolled');
+   window.scrollTo({top:0,behavior:'instant'});
+ }
+ enterButton.addEventListener('click',enterSite);
+ enterButton.addEventListener('keydown',function(e){
+   if(e.key==='Enter'||e.key===' '){enterSite(e);}
  });
 })();
 </script>
