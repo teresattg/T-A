@@ -1726,10 +1726,22 @@ body.page-scrolled header{transform:translateY(0)!important}
 @media(max-width:600px){.envelope{width:100vw;height:100svh;min-height:0}.envelope-address{bottom:11%}.envelope-address span{font-size:23px}.envelope-seal{width:76px;height:76px}.envelope-instruction{font-size:18px;margin:17px 12px 10px}}
 @media(prefers-reduced-motion:reduce){.envelope-gateway,.envelope-flap,.envelope-card,.envelope-seal{transition:none!important}}
 </style>
-<style id="temporary-access-recovery">
-/* Recuperación temporal: mantener accesible el contenido mientras se rehace la portada */
-#envelope-gateway{display:none!important;visibility:hidden!important;pointer-events:none!important}
-body header{transform:translateY(0)!important;visibility:visible!important}
+<style id="envelope-rebuild-safe">
+/* Portada recuperada: pliegues definidos y acceso controlado */
+#envelope-gateway{display:grid!important;visibility:visible!important;pointer-events:auto!important;opacity:1!important}
+#envelope-gateway .envelope{overflow:hidden!important;isolation:isolate!important}
+#envelope-gateway .envelope-back{position:absolute!important;inset:0!important;z-index:0!important}
+#envelope-gateway .envelope-left-fold,
+#envelope-gateway .envelope-right-fold,
+#envelope-gateway .envelope-bottom-fold,
+#envelope-gateway .envelope-flap{position:absolute!important;display:block!important;visibility:visible!important;opacity:1!important;pointer-events:none!important}
+#envelope-gateway .envelope-left-fold{inset:0!important;z-index:2!important;background:#b9c5b2!important;clip-path:polygon(0 0,50% 50%,0 100%)!important}
+#envelope-gateway .envelope-right-fold{inset:0!important;z-index:2!important;background:#aab8a2!important;clip-path:polygon(100% 0,50% 50%,100% 100%)!important}
+#envelope-gateway .envelope-bottom-fold{inset:0!important;z-index:3!important;background:#9eae96!important;clip-path:polygon(0 100%,50% 50%,100% 100%)!important}
+#envelope-gateway .envelope-flap{inset:0 0 auto!important;height:57%!important;z-index:4!important;background:#cbd4c4!important;clip-path:polygon(0 0,100% 0,50% 100%)!important}
+#envelope-gateway .envelope-card{z-index:1!important}
+#envelope-gateway.is-open .envelope-card{z-index:7!important}
+#envelope-gateway .envelope-seal{z-index:8!important;pointer-events:auto!important}
 </style>
 </head><body>
 <div class="envelope-gateway" id="envelope-gateway" aria-label="Abrir invitación de boda">
