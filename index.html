@@ -1656,6 +1656,22 @@ body.page-scrolled header{transform:translateY(0)!important}
 #guia-alicante .guide-activity-note{font-size:10px!important;letter-spacing:.05em;color:#987447!important;text-transform:uppercase}
 @media(max-width:760px){#guia-alicante .guide-activities{margin:0 -20px 55px;padding:42px 20px}#guia-alicante .guide-activity-grid{grid-template-columns:1fr}#guia-alicante .guide-activity-card.featured{grid-column:auto;grid-template-columns:1fr;gap:14px}#guia-alicante .guide-activity-image{min-height:190px;max-height:230px}#guia-alicante .guide-activities-heading h3{font-size:34px}}
 
+
+/* Recomendaciones de alojamiento para invitados */
+.hotel-guide{margin:42px 0 18px;padding:38px 34px;background:#e8e8d6;border-top:1px solid #345b4525;border-bottom:1px solid #345b4525}
+.hotel-guide-intro{text-align:center;max-width:760px;margin:0 auto 34px}
+.hotel-guide-intro h3{font:40px 'Cormorant Garamond',serif;color:#987447;margin:0 0 10px}
+.hotel-guide-intro p{font-size:13px;line-height:1.8;color:#68776c;margin:0}
+.hotel-guide-group{max-width:900px;margin:0 auto 28px}
+.hotel-guide-group h4{font:30px 'Cormorant Garamond',serif;color:#665344;margin:0 0 12px}
+.hotel-guide-list{list-style:none;padding:0;margin:0;counter-reset:hotel}
+.hotel-guide-list li{counter-increment:hotel;display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;padding:12px 0;border-bottom:1px solid #A9823D35;color:#68776c;font-size:13px;line-height:1.7}
+.hotel-guide-list li:before{content:counter(hotel) ".";color:#A9823D;font:20px 'Cormorant Garamond',serif}
+.hotel-guide-list strong{color:#665344;font-size:14px}
+.hotel-guide-list a{color:#987447;text-decoration:none;border-bottom:1px solid #A9823D66}
+.hotel-guide-note{text-align:center;font-size:11px;line-height:1.7;color:#8b7b68;max-width:760px;margin:28px auto 0}
+@media(max-width:700px){.hotel-guide{padding:30px 18px;margin:30px -20px 10px}.hotel-guide-intro h3{font-size:34px}.hotel-guide-list li{grid-template-columns:22px minmax(0,1fr);gap:7px}}
+
 </style>
 </head><body><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#guia-alicante">Descubre Alicante</a><a href="#dress-code">Dress code</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-invitation-image-wrap">
@@ -1699,7 +1715,37 @@ body.page-scrolled header{transform:translateY(0)!important}
     <img class="dress-code-illustration" src="Parejas%20elegantes%20en%20acuarela%20(1).png?v=3c94350" alt="Inspiración de vestimenta elegante para la boda"/>
   </div>
 </section>
-<section class="travel" id="recomendaciones"><div class="section"><div class="section-heading"><p data-i="travelKicker">Información práctica</p><h2 data-i="travelTitle">Cómo llegar y alojarse</h2></div><div class="venue-grid travel-layout"><article class="venue"><div class="type">En tren</div><h3>Llegar a Alicante en tren</h3><p>La estación de llegada es <strong>Alicante / Alacant Terminal</strong>, con conexiones de alta velocidad, larga distancia y trenes regionales. Desde allí, la opción más cómoda para llegar a Jardines de Abril es continuar en taxi hasta Sant Joan d'Alacant.</p><p>También podéis consultar las conexiones de autobús hacia Sant Joan, como la línea 23 (Alicante–Hospital de Sant Joan–Sant Joan–Mutxamel), y comprobar el recorrido y la parada más conveniente para vuestro alojamiento.</p><a href="https://www.renfe.com/es/es" target="_blank" rel="noopener">Consultar trenes y billetes ↗</a><br/><a href="https://alicante.vectalia.es/linea/linea-23-alicante-hospital-de-sant-joan-sant-joan-mutxamel/" target="_blank" rel="noopener">Consultar línea 23 de autobús ↗</a></article><article class="venue"><div class="type">En avión</div><h3>Aeropuerto de Alicante-Elche (ALC)</h3><p>El aeropuerto más cercano es el de Alicante-Elche Miguel Hernández. Desde allí podéis llegar a Sant Joan d'Alacant en taxi, coche o transporte público.</p></article><article class="venue"><div class="type">En coche</div><h3>Cómo llegar al recinto</h3><p>Más arriba se encuentra el mapa para llegar a la finca. En ella se puede aparcar perfectamente. El espacio de aparcamiento es privado para la celebración.</p></article><article class="venue"><div class="type">Alojamiento</div><h3>Dónde alojarse</h3><p>Podéis buscar alojamiento en Sant Joan d'Alacant, Playa de San Juan o Alicante. Más adelante añadiremos recomendaciones concretas.</p></article></div><div class="wedding-hotel-ending"><div class="wedding-thanks"><img class="venice-thanks-bg" src="Selfi%20de%20pareja%20junto%20al%20mar%20en%20acuarela.png?v=68f1f9b" alt="" aria-hidden="true"/><div class="wedding-thanks-text"><h2 data-es="¡Gracias!" data-pt="Obrigado!">¡Gracias!</h2><p data-es="¡Os esperamos el 28 de agosto de 2027 en Sant Joan d'Alacant!" data-pt="Esperamos por vocês no dia 28 de agosto de 2027 em Sant Joan d'Alacant!">¡Os esperamos el 28 de agosto de 2027 en Alicante!</p><span aria-hidden="true" class="wedding-heart">♡</span></div></div></div></div></section>
+<section class="travel" id="recomendaciones"><div class="section"><div class="section-heading"><p data-i="travelKicker">Información práctica</p><h2 data-i="travelTitle">Cómo llegar y alojarse</h2></div><div class="venue-grid travel-layout"><article class="venue"><div class="type">En tren</div><h3>Llegar a Alicante en tren</h3><p>La estación de llegada es <strong>Alicante / Alacant Terminal</strong>, con conexiones de alta velocidad, larga distancia y trenes regionales. Desde allí, la opción más cómoda para llegar a Jardines de Abril es continuar en taxi hasta Sant Joan d'Alacant.</p><p>También podéis consultar las conexiones de autobús hacia Sant Joan, como la línea 23 (Alicante–Hospital de Sant Joan–Sant Joan–Mutxamel), y comprobar el recorrido y la parada más conveniente para vuestro alojamiento.</p><a href="https://www.renfe.com/es/es" target="_blank" rel="noopener">Consultar trenes y billetes ↗</a><br/><a href="https://alicante.vectalia.es/linea/linea-23-alicante-hospital-de-sant-joan-sant-joan-mutxamel/" target="_blank" rel="noopener">Consultar línea 23 de autobús ↗</a></article><article class="venue"><div class="type">En avión</div><h3>Aeropuerto de Alicante-Elche (ALC)</h3><p>El aeropuerto más cercano es el de Alicante-Elche Miguel Hernández. Desde allí podéis llegar a Sant Joan d'Alacant en taxi, coche o transporte público.</p></article><article class="venue"><div class="type">En coche</div><h3>Cómo llegar al recinto</h3><p>Más arriba se encuentra el mapa para llegar a la finca. En ella se puede aparcar perfectamente. El espacio de aparcamiento es privado para la celebración.</p></article><div class="hotel-guide">
+  <div class="hotel-guide-intro">
+    <h3>Hoteles y alojamientos</h3>
+    <p>Para que podáis ir buscando dónde alojaros, os dejamos una selección de opciones en los alrededores de Jardines de Abril. Hemos incluido alternativas económicas, hoteles con una buena relación calidad-precio y opciones para quienes prefiráis alojaros junto al mar.</p>
+    <p>Las ubicaciones están señaladas en nuestro <a href="https://www.google.com/maps/search/?api=1&amp;query=hoteles+Sant+Joan+d%27Alacant+Alicante" target="_blank" rel="noopener">mapa de alojamientos ↗</a>.</p>
+  </div>
+  <div class="hotel-guide-group">
+    <h4>Opciones económicas · €</h4>
+    <ol class="hotel-guide-list">
+      <li><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hostal+Monreal+Sant+Joan+d%27Alacant" target="_blank" rel="noopener">Hostal Monreal</a></strong> — Alojamiento sencillo en el centro de Sant Joan, una alternativa práctica para ajustar el presupuesto. <a href="tel:+34605177899">605 17 78 99</a>.</div></li>
+      <li><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hostal+Colon+Sant+Joan+d%27Alacant" target="_blank" rel="noopener">Pensión / Hostal Colón</a></strong> — Opción básica y céntrica, con habitaciones y apartamentos turísticos. <a href="tel:+34965651833">965 65 18 33</a>.</div></li>
+      <li><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Villa+San+Juan+Sant+Joan+d%27Alacant" target="_blank" rel="noopener">Hotel Villa San Juan</a></strong> — Hotel funcional en el centro de Sant Joan, con servicios y comercios cerca. <a href="tel:+34965653954">965 65 39 54</a>.</div></li>
+    </ol>
+  </div>
+  <div class="hotel-guide-group">
+    <h4>Nuestros favoritos · €€</h4>
+    <ol class="hotel-guide-list">
+      <li><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hospedium+Hotel+Abril+Sant+Joan+d%27Alacant" target="_blank" rel="noopener">Hospedium Hotel Abril</a></strong> — Buena opción por sus instalaciones, piscina y acceso cómodo por carretera. <a href="tel:+34965653408">965 65 34 08</a>.</div></li>
+      <li><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Torre+San+Juan+Alicante" target="_blank" rel="noopener">Hotel Torre San Juan</a></strong> — Hotel con encanto en una finca tradicional, con jardín y ambiente tranquilo. <a href="tel:+34965940973">965 94 09 73</a>.</div></li>
+      <li><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Complejo+San+Juan+Grupo+PSN+Alicante" target="_blank" rel="noopener">Complejo San Juan · Grupo PSN</a></strong> — Complejo amplio, especialmente interesante para familias y estancias con niños. <a href="tel:+34965942050">965 94 20 50</a>.</div></li>
+    </ol>
+  </div>
+  <div class="hotel-guide-group">
+    <h4>Opciones junto al mar y de categoría superior · €€€</h4>
+    <ol class="hotel-guide-list">
+      <li><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Port+Alicante+City+Beach+Hotel" target="_blank" rel="noopener">Port Alicante City &amp; Beach</a></strong> — Hotel moderno en Playa de San Juan, con piscina y servicios para disfrutar de la zona de playa. <a href="tel:+34965156185">965 15 61 85</a>.</div></li>
+      <li><div><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Almirante+Playa+San+Juan+Alicante" target="_blank" rel="noopener">Hotel Almirante</a></strong> — Una alternativa de categoría superior junto a la Playa de San Juan. <a href="tel:+34965650112">965 65 01 12</a>.</div></li>
+    </ol>
+  </div>
+  <p class="hotel-guide-note">Los símbolos € indican una orientación de categoría, no una tarifa cerrada. Los precios pueden variar según la temporada, el tipo de habitación y la antelación. Para el fin de semana de la boda (28 de agosto de 2027), os recomendamos consultar directamente con cada alojamiento y preguntar por posibles tarifas especiales para nuestros invitados.</p>
+</div></div><div class="wedding-hotel-ending"><div class="wedding-thanks"><img class="venice-thanks-bg" src="Selfi%20de%20pareja%20junto%20al%20mar%20en%20acuarela.png?v=68f1f9b" alt="" aria-hidden="true"/><div class="wedding-thanks-text"><h2 data-es="¡Gracias!" data-pt="Obrigado!">¡Gracias!</h2><p data-es="¡Os esperamos el 28 de agosto de 2027 en Sant Joan d'Alacant!" data-pt="Esperamos por vocês no dia 28 de agosto de 2027 em Sant Joan d'Alacant!">¡Os esperamos el 28 de agosto de 2027 en Alicante!</p><span aria-hidden="true" class="wedding-heart">♡</span></div></div></div></div></section>
 
 <section class="section" id="guia-alicante">
   <div class="guide-intro">
