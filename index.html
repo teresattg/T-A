@@ -2213,7 +2213,7 @@ header .nav>a.mark .amp{
 
 
 <style id="main-cover-final-correction">
-/* Portada principal: fotografía a color, bordes muy suaves integrados en el fondo arena */
+/* Portada principal: difuminado perimetral uniforme, sin recorte ovalado ni cambios de color */
 #inicio.hero{
   position:relative!important;
   background:#DFD0B8!important;
@@ -2230,12 +2230,14 @@ header .nav>a.mark .amp{
   object-fit:cover!important;object-position:center center!important;
   opacity:1!important;filter:none!important;
   mix-blend-mode:normal!important;
-  -webkit-mask-image:radial-gradient(ellipse 96% 88% at 50% 49%,
-    #000 43%,rgba(0,0,0,.98) 55%,rgba(0,0,0,.88) 67%,
-    rgba(0,0,0,.62) 79%,rgba(0,0,0,.28) 91%,transparent 100%)!important;
-  mask-image:radial-gradient(ellipse 96% 88% at 50% 49%,
-    #000 43%,rgba(0,0,0,.98) 55%,rgba(0,0,0,.88) 67%,
-    rgba(0,0,0,.62) 79%,rgba(0,0,0,.28) 91%,transparent 100%)!important;
+  -webkit-mask-image:
+    linear-gradient(to right,transparent 0%,#000 13%,#000 87%,transparent 100%),
+    linear-gradient(to bottom,transparent 0%,#000 11%,#000 89%,transparent 100%)!important;
+  -webkit-mask-composite:source-in!important;
+  mask-image:
+    linear-gradient(to right,transparent 0%,#000 13%,#000 87%,transparent 100%),
+    linear-gradient(to bottom,transparent 0%,#000 11%,#000 89%,transparent 100%)!important;
+  mask-composite:intersect!important;
 }
 #inicio .hero-cover-caption{
   position:absolute!important;z-index:20!important;
@@ -2250,19 +2252,20 @@ header .nav>a.mark .amp{
 }
 #inicio .hero-cover-names,#inicio .hero-cover-date{
   position:relative!important;display:block!important;
+  color:#fff8ec!important;
 }
-#inicio .hero-cover-names{color:#fff8ec!important}
-#inicio .hero-cover-date{color:#fff8ec!important}
 @media(max-width:700px){
   #inicio.hero{height:88svh!important;min-height:88svh!important}
   #inicio .hero-cover-caption{top:clamp(16px,3.5vh,32px)!important;padding:0 8px!important}
   #inicio img.cover-invitation-image{
-    -webkit-mask-image:radial-gradient(ellipse 100% 89% at 50% 49%,
-      #000 40%,rgba(0,0,0,.97) 54%,rgba(0,0,0,.86) 67%,
-      rgba(0,0,0,.58) 80%,rgba(0,0,0,.24) 92%,transparent 100%)!important;
-    mask-image:radial-gradient(ellipse 100% 89% at 50% 49%,
-      #000 40%,rgba(0,0,0,.97) 54%,rgba(0,0,0,.86) 67%,
-      rgba(0,0,0,.58) 80%,rgba(0,0,0,.24) 92%,transparent 100%)!important;
+    -webkit-mask-image:
+      linear-gradient(to right,transparent 0%,#000 11%,#000 89%,transparent 100%),
+      linear-gradient(to bottom,transparent 0%,#000 9%,#000 91%,transparent 100%)!important;
+    -webkit-mask-composite:source-in!important;
+    mask-image:
+      linear-gradient(to right,transparent 0%,#000 11%,#000 89%,transparent 100%),
+      linear-gradient(to bottom,transparent 0%,#000 9%,#000 91%,transparent 100%)!important;
+    mask-composite:intersect!important;
   }
 }
 </style>
