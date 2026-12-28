@@ -2278,6 +2278,35 @@ header .nav>a.mark .amp{
   
 </div></div><div class="wedding-hotel-ending"><div class="wedding-thanks"><img class="venice-thanks-bg" src="Paseo%20en%20kayak%20sobre%20aguas%20turquesas.png" alt="" aria-hidden="true"/><div class="wedding-thanks-text"><h2 data-es="¡Gracias!" data-pt="Obrigado!">¡Gracias!</h2><p data-es="¡Os esperamos el 28 de agosto de 2027 en Sant Joan d'Alacant!" data-pt="Esperamos por vocês no dia 28 de agosto de 2027 em Sant Joan d'Alacant!">¡Os esperamos el 28 de agosto de 2027 en Alicante!</p><span aria-hidden="true" class="wedding-heart">♡</span></div></div></div></div></section>
 
+<section class="section" id="asistencia">
+  <div class="section-heading">
+    <p>Nos encantará contar contigo</p>
+    <h2>Confirmación de asistencia</h2>
+    <p>Por favor, confirma la asistencia de todas las personas de tu grupo en un único formulario.</p>
+  </div>
+  <div class="rsvp-photo-wrap"><img class="rsvp-photo" src="95428EC7-459B-470D-8A56-C725EBF0AD99.JPG" alt="Teresa y Alberto celebrando su compromiso"/></div>
+  <div class="rsvp">
+    <form id="wedding-rsvp-form">
+      <div class="form-grid">
+        <div class="field"><label for="rsvp-sender-name">Tu nombre</label><input id="rsvp-sender-name" name="senderName" autocomplete="given-name" required maxlength="60" placeholder="Nombre"/></div>
+        <div class="field"><label for="rsvp-sender-surname">Tu primer apellido</label><input id="rsvp-sender-surname" name="senderSurname" autocomplete="family-name" required maxlength="60" placeholder="Un apellido"/></div>
+      </div>
+      <div class="field"><label for="rsvp-email">Tu correo electrónico</label><input id="rsvp-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="nombre@correo.com"/></div>
+      <div class="field"><label>¿Vais a asistir?</label>
+        <div class="rsvp-choice"><label><input type="radio" name="attendance" value="Sí" required/> Sí, asistiremos</label><label><input type="radio" name="attendance" value="No"/> No podremos asistir</label></div>
+      </div>
+      <div id="rsvp-guests-area" hidden>
+        <div class="rsvp-guests-heading"><h3>Personas que asistiréis</h3><p>Tu nombre y apellido aparecerán ya rellenados en la primera persona. Añade aquí al resto de invitados.</p></div>
+        <div id="rsvp-guests"></div>
+        <button class="rsvp-add" type="button" id="rsvp-add-guest">+ Añadir otra persona</button>
+      </div>
+      <div class="field"><label for="rsvp-message">¿Quieres añadir algún comentario?</label><textarea id="rsvp-message" name="message" maxlength="700" placeholder="Comentario (opcional)"></textarea></div>
+      <button class="submit" id="rsvp-submit" type="submit">Enviar confirmación</button>
+      <p class="notice" id="rsvp-status" role="status" aria-live="polite">Los datos se utilizarán únicamente para organizar la boda y atender las necesidades del menú.</p>
+    </form>
+  </div>
+</section>
+
 <section class="section" id="guia-alicante">
   <div class="guide-intro">
     
@@ -2421,34 +2450,7 @@ header .nav>a.mark .amp{
   <p class="guide-note">Esperamos que disfrutéis de estos días tanto como nosotros disfrutaremos compartiéndolos con vosotros.</p>
 </section>
 
-<section class="section" id="asistencia">
-  <div class="section-heading">
-    <p>Nos encantará contar contigo</p>
-    <h2>Confirmación de asistencia</h2>
-    <p>Por favor, confirma la asistencia de todas las personas de tu grupo en un único formulario.</p>
-  </div>
-  <div class="rsvp-photo-wrap"><img class="rsvp-photo" src="95428EC7-459B-470D-8A56-C725EBF0AD99.JPG" alt="Teresa y Alberto celebrando su compromiso"/></div>
-  <div class="rsvp">
-    <form id="wedding-rsvp-form">
-      <div class="form-grid">
-        <div class="field"><label for="rsvp-sender-name">Tu nombre</label><input id="rsvp-sender-name" name="senderName" autocomplete="given-name" required maxlength="60" placeholder="Nombre"/></div>
-        <div class="field"><label for="rsvp-sender-surname">Tu primer apellido</label><input id="rsvp-sender-surname" name="senderSurname" autocomplete="family-name" required maxlength="60" placeholder="Un apellido"/></div>
-      </div>
-      <div class="field"><label for="rsvp-email">Tu correo electrónico</label><input id="rsvp-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="nombre@correo.com"/></div>
-      <div class="field"><label>¿Vais a asistir?</label>
-        <div class="rsvp-choice"><label><input type="radio" name="attendance" value="Sí" required/> Sí, asistiremos</label><label><input type="radio" name="attendance" value="No"/> No podremos asistir</label></div>
-      </div>
-      <div id="rsvp-guests-area" hidden>
-        <div class="rsvp-guests-heading"><h3>Personas que asistiréis</h3><p>Tu nombre y apellido aparecerán ya rellenados en la primera persona. Añade aquí al resto de invitados.</p></div>
-        <div id="rsvp-guests"></div>
-        <button class="rsvp-add" type="button" id="rsvp-add-guest">+ Añadir otra persona</button>
-      </div>
-      <div class="field"><label for="rsvp-message">¿Quieres añadir algún comentario?</label><textarea id="rsvp-message" name="message" maxlength="700" placeholder="Comentario (opcional)"></textarea></div>
-      <button class="submit" id="rsvp-submit" type="submit">Enviar confirmación</button>
-      <p class="notice" id="rsvp-status" role="status" aria-live="polite">Los datos se utilizarán únicamente para organizar la boda y atender las necesidades del menú.</p>
-    </form>
-  </div>
-</section>
+
 </main><footer><span class="brand-script">T&amp;A</span> · 28.08.2027 · Sant Joan d’Alacant</footer><script>
 (function(){
  const target = new Date('2027-08-28T18:00:00+02:00').getTime();
