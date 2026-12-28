@@ -1836,12 +1836,39 @@ body.page-scrolled header{transform:translateY(0)!important}
 }
 </style>
 
+
+<style id="sage-envelope-cleanup">
+/* Portada inicial: solo fondo verde salvia, invitación y sello; sin marco blanco ni texto auxiliar */
+#envelope-gateway{background:#aeb8a4!important}
+#envelope-gateway .envelope{
+  width:min(540px,100vw)!important;
+  height:min(760px,100svh)!important;
+  min-height:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  border:0!important;
+}
+#envelope-gateway .envelope-back{
+  background:#aeb8a4!important;
+}
+#envelope-gateway .envelope-back:after{display:none!important}
+#envelope-gateway .envelope-card{
+  background:transparent!important;
+  box-shadow:none!important;
+  border:0!important;
+}
+#envelope-gateway .envelope-instruction{display:none!important}
+@media(min-width:700px){
+  #envelope-gateway .envelope{width:min(540px,78vw)!important;height:min(760px,88svh)!important}
+}
+</style>
+
 </head><body>
 <div class="envelope-gateway" id="envelope-gateway">
   <div class="envelope-scene">
     <div class="envelope">
       <div class="envelope-back"></div>
-      <div class="envelope-card"><img src="./Invitacio%CC%81n%20de%20boda%20en%20acuarela%20floral.png" alt="Invitación de boda en acuarela de Teresa y Alberto"/></div>
+      <div class="envelope-card"><img src="./Invitacio%CC%81n%20de%20boda%20en%20acuarela%20floral.png" alt="Invitación de boda de Teresa y Alberto"/></div>
       <div class="envelope-left-fold"></div>
       <div class="envelope-right-fold"></div>
       <div class="envelope-bottom-fold"></div>
@@ -1849,7 +1876,6 @@ body.page-scrolled header{transform:translateY(0)!important}
       <div class="envelope-address"><span>Teresa &amp; Alberto</span><small>28 · 08 · 2027</small></div>
       <button class="envelope-seal" id="envelope-open" type="button" aria-label="Abrir el sobre"><span class="seal-monogram">T&amp;A</span></button>
     </div>
-    <p class="envelope-instruction">Una invitación especial, hecha para vosotros</p>
     <button class="envelope-enter" id="envelope-enter" type="button" hidden>Entrar en nuestra boda</button>
   </div>
 </div>
