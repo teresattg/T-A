@@ -2189,14 +2189,25 @@ header .nav>a.mark .amp{
   object-fit:cover!important;
   background:transparent!important;
   border:0!important;outline:0!important;box-shadow:none!important;
-  /* Integra el papel claro de la acuarela con el fondo salvia y suaviza el perímetro */
-  mix-blend-mode:multiply!important;
+  /* Mantiene los colores originales de la acuarela; solo se suavizan los bordes */
+  mix-blend-mode:normal!important;
+  filter:none!important;
   -webkit-mask-image:radial-gradient(ellipse 92% 91% at 50% 49%,
     #000 38%,rgba(0,0,0,.98) 51%,rgba(0,0,0,.82) 66%,
     rgba(0,0,0,.48) 80%,rgba(0,0,0,.16) 93%,transparent 100%)!important;
   mask-image:radial-gradient(ellipse 92% 91% at 50% 49%,
     #000 38%,rgba(0,0,0,.98) 51%,rgba(0,0,0,.82) 66%,
     rgba(0,0,0,.48) 80%,rgba(0,0,0,.16) 93%,transparent 100%)!important;
+}
+/* Tipografía de la portada del sobre en marrón cálido */
+#envelope-gateway .envelope-address,
+#envelope-gateway .envelope-address span,
+#envelope-gateway .envelope-address small{
+  color:#6b4935!important;
+}
+#envelope-gateway .envelope-seal,
+#envelope-gateway .seal-monogram{
+  color:#6b4935!important;
 }
 </style>
 
