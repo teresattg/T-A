@@ -1803,6 +1803,39 @@ body.page-scrolled header{transform:translateY(0)!important}
 #inicio.hero{display:flex!important;visibility:visible!important;opacity:1!important}
 #inicio .cover-invitation-image-wrap,#inicio img.cover-invitation-image{visibility:visible!important;opacity:1!important}
 </style>
+
+<style id="envelope-enter-button-recovery">
+/* El botón de acceso queda siempre dentro del viewport, también en móvil */
+#envelope-gateway .envelope-enter{
+  position:fixed!important;
+  left:50%!important;
+  bottom:max(22px,env(safe-area-inset-bottom))!important;
+  transform:translateX(-50%)!important;
+  z-index:1105!important;
+  display:block;
+  min-height:46px!important;
+  padding:14px 26px!important;
+  background:#f8f4e9!important;
+  color:#66533e!important;
+  border:1px solid #a9823d!important;
+  box-shadow:0 4px 18px #3d463533!important;
+  white-space:nowrap!important;
+}
+#envelope-gateway .envelope-enter[hidden]{display:none!important}
+#envelope-gateway.is-open .envelope-instruction{
+  position:fixed!important;
+  left:12px!important;right:12px!important;
+  bottom:78px!important;
+  z-index:1104!important;
+  margin:0!important;
+  color:#66533e!important;
+  text-shadow:0 1px 5px #f4f0e7!important;
+}
+@media(max-height:650px){
+  #envelope-gateway.is-open .envelope-instruction{display:none!important}
+}
+</style>
+
 </head><body>
 <div class="envelope-gateway" id="envelope-gateway">
   <div class="envelope-scene">
