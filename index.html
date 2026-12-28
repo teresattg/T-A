@@ -1477,10 +1477,15 @@ body.page-scrolled header{transform:translateY(0)!important}
 #guia-alicante .guide-more h3{font:38px 'Cormorant Garamond',serif;color:#987447;text-align:center;margin:0 0 8px}
 #guia-alicante .guide-more>div>p{text-align:center;color:#68776c;font-size:13px;margin:0 auto 28px}
 #guia-alicante .guide-places{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-#guia-alicante .guide-place{padding:20px 18px;background:#f8f4e5;border:1px solid #A9823D40;display:flex;flex-direction:column;min-height:180px}
+#guia-alicante .guide-place{padding:0;background:#f8f4e5;border:1px solid #A9823D40;display:flex;flex-direction:column;min-height:0;overflow:hidden;border-radius:12px}
+#guia-alicante .guide-place>img{display:block;width:100%;height:158px;object-fit:cover;object-position:center}
+#guia-alicante .guide-place .place-copy{padding:15px 18px 18px;display:flex;flex-direction:column;flex:1}
 #guia-alicante .guide-place .place-no{font-size:10px;letter-spacing:.18em;color:#A9823D}
 #guia-alicante .guide-place h4{font:26px 'Cormorant Garamond',serif;color:#665344;margin:8px 0}
-#guia-alicante .guide-place p{font-size:12px;line-height:1.7;color:#68776c;margin:0 0 17px}
+#guia-alicante .guide-place p{font-size:12px;line-height:1.7;color:#68776c;margin:0 0 12px}
+#guia-alicante .guide-place .photo-credit{font-size:9px;line-height:1.4;color:#9a8b78;text-decoration:none;margin:0 0 12px}
+#guia-alicante .guide-place .photo-credit:hover{text-decoration:underline}
+#guia-alicante .guide-place .place-copy>a:last-child{margin-top:auto}
 #guia-alicante .guide-no-car{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
 #guia-alicante .guide-no-car-art{min-height:270px;background:linear-gradient(145deg,#e8e8d6,#d5dfd9);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
 #guia-alicante .guide-no-car-art:before{content:"";position:absolute;width:220px;height:220px;border:1px solid #A9823D88;border-radius:50%}
@@ -1627,28 +1632,36 @@ body.page-scrolled header{transform:translateY(0)!important}
       <p>Si tenéis algo más de tiempo, aquí van cuatro escapadas que merecen la pena.</p>
       <div class="guide-places">
         <article class="guide-place">
-          <span class="place-no">01 · MAR</span>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%BApula_d%27Altea.jpg?width=1200" alt="Cúpula azul de la iglesia de Altea y casco antiguo" loading="lazy" decoding="async"/>
+          <div class="place-copy"><span class="place-no">01 · MAR</span>
           <h4>Altea</h4>
           <p>Casitas blancas, calles empedradas, cúpula azul y preciosos miradores al Mediterráneo.</p>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=Altea+Alicante" target="_blank" rel="noopener">Ver ubicación ↗</a>
+          <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:C%C3%BApula_d%27Altea.jpg" target="_blank" rel="noopener">Fotografía: Nikon63 · CC BY-SA 4.0</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Altea+Alicante" target="_blank" rel="noopener">Ver ubicación ↗</a></div>
         </article>
         <article class="guide-place">
-          <span class="place-no">02 · MONTAÑA</span>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Guadalest_-_Castillo_del_Rey.jpg?width=1200" alt="Castillo del Rey sobre las rocas de Guadalest" loading="lazy" decoding="async"/>
+          <div class="place-copy"><span class="place-no">02 · MONTAÑA</span>
           <h4>Guadalest</h4>
           <p>Un pequeño pueblo entre montañas, con un castillo, callejuelas y vistas al embalse.</p>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=El+Castell+de+Guadalest" target="_blank" rel="noopener">Ver ubicación ↗</a>
+          <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Guadalest_-_Castillo_del_Rey.jpg" target="_blank" rel="noopener">Fotografía: Rodriguillo · Dominio público</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=El+Castell+de+Guadalest" target="_blank" rel="noopener">Ver ubicación ↗</a></div>
         </article>
         <article class="guide-place">
-          <span class="place-no">03 · ISLA</span>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tabarca_%282005%29.jpg?width=1200" alt="Vista de la isla de Tabarca junto al mar" loading="lazy" decoding="async"/>
+          <div class="place-copy"><span class="place-no">03 · ISLA</span>
           <h4>Tabarca</h4>
           <p>Una escapada en barco para pasear por la isla y disfrutar de sus aguas y calas.</p>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=Isla+de+Tabarca+Alicante" target="_blank" rel="noopener">Ver ubicación ↗</a>
+          <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Tabarca_%282005%29.jpg" target="_blank" rel="noopener">Fotografía: Jnordmark · Dominio público</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Isla+de+Tabarca+Alicante" target="_blank" rel="noopener">Ver ubicación ↗</a></div>
         </article>
         <article class="guide-place">
-          <span class="place-no">04 · COSTA</span>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vista_sobre_Calpe_y_el_Pe%C3%B1%C3%B3n_de_Ifach.jpg?width=1200" alt="Vista de Calpe y el Peñón de Ifach desde la costa" loading="lazy" decoding="async"/>
+          <div class="place-copy"><span class="place-no">04 · COSTA</span>
           <h4>Calpe</h4>
           <p>El Peñón de Ifach, playas amplias y un bonito paseo junto al mar.</p>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=Calpe+Alicante" target="_blank" rel="noopener">Ver ubicación ↗</a>
+          <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Vista_sobre_Calpe_y_el_Pe%C3%B1%C3%B3n_de_Ifach.jpg" target="_blank" rel="noopener">Fotografía: Nicolas Vigier · CC0</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Calpe+Alicante" target="_blank" rel="noopener">Ver ubicación ↗</a></div>
         </article>
       </div>
     </div>
