@@ -1749,11 +1749,7 @@ body.page-scrolled header{transform:translateY(0)!important}
 #envelope-gateway.is-open .envelope-right-fold,
 #envelope-gateway.is-open .envelope-bottom-fold{opacity:0!important}
 </style>
-<style id="site-access-recovery">
-/* Acceso directo a toda la web: portada interactiva retirada temporalmente */
-#envelope-gateway{display:none!important}
-body header{transform:translateY(0)!important;visibility:visible!important;position:sticky!important;top:0!important}
-</style>
+
 
 <style id="kayak-editorial-cover">
 /* Nueva portada: kayak integrado en el fondo arena mediante transparencia y bordes difuminados */
@@ -1790,6 +1786,23 @@ body header{transform:translateY(0)!important;visibility:visible!important;posit
 }
 </style>
 </head><body>
+<div class="envelope-gateway" id="envelope-gateway">
+  <div class="envelope-scene">
+    <div class="envelope">
+      <div class="envelope-back"></div>
+      <div class="envelope-card"><img src="Invitación de boda en acuarela floral.png" alt="Invitación de boda en acuarela de Teresa y Alberto"/></div>
+      <div class="envelope-left-fold"></div>
+      <div class="envelope-right-fold"></div>
+      <div class="envelope-bottom-fold"></div>
+      <div class="envelope-flap"></div>
+      <div class="envelope-address"><span>Teresa &amp; Alberto</span><small>28 · 08 · 2027</small></div>
+      <button class="envelope-seal" id="envelope-open" type="button" aria-label="Abrir el sobre"><span class="seal-monogram">T&amp;A</span></button>
+    </div>
+    <p class="envelope-instruction">Una invitación especial, hecha para vosotros</p>
+    <button class="envelope-enter" id="envelope-enter" type="button" hidden>Entrar en nuestra boda</button>
+  </div>
+</div>
+
 <header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#guia-alicante">Descubre Alicante</a><a href="#dress-code">Dress code</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-invitation-image-wrap">
     <img class="cover-invitation-image" src="Paseo en kayak sobre aguas turquesas.png" alt="Paseo en kayak sobre aguas turquesas"/>
