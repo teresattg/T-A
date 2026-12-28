@@ -1445,7 +1445,65 @@ body.page-scrolled header{transform:translateY(0)!important}
 #inicio img.cover-invitation-image{display:block!important;width:100%!important;height:100%!important;max-width:100vw!important;max-height:100vh!important;max-height:100svh!important;object-fit:contain!important;object-position:center center!important;margin:0!important}
 @media(prefers-reduced-motion:reduce){header{transition:none!important}}
 </style>
-</head><body><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#dress-code">Dress code</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
+
+<style id="alicante-guide-styles">
+#guia-alicante{max-width:1180px;padding-top:92px;padding-bottom:100px}
+#guia-alicante .guide-intro{max-width:720px;margin:0 auto 54px;text-align:center}
+#guia-alicante .guide-intro .guide-kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#A9823D}
+#guia-alicante .guide-intro h2{margin:12px 0 16px;color:#987447}
+#guia-alicante .guide-intro .guide-lead{font:italic 23px/1.5 'Cormorant Garamond',Georgia,serif;color:#665344}
+#guia-alicante .guide-intro .guide-copy{max-width:600px;margin:0 auto;color:#68776c;font-size:14px;line-height:1.9}
+#guia-alicante .guide-rule{height:1px;background:#A9823D55;max-width:160px;margin:28px auto}
+#guia-alicante .guide-subtitle{text-align:center;margin:0 0 30px}
+#guia-alicante .guide-subtitle h3{font-size:38px;color:#987447;margin:0 0 7px}
+#guia-alicante .guide-subtitle p{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8299a4}
+#guia-alicante .guide-days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-bottom:76px}
+#guia-alicante .guide-day{background:#fffdf4;border:1px solid #b99a694d;display:flex;flex-direction:column;min-width:0}
+#guia-alicante .guide-art{height:160px;position:relative;overflow:hidden;background:#e8e8d6;display:flex;align-items:center;justify-content:center}
+#guia-alicante .guide-art:before,#guia-alicante .guide-art:after{content:"";position:absolute;border:1px solid #A9823D66;border-radius:50%;width:180px;height:180px}
+#guia-alicante .guide-art:after{width:125px;height:125px}
+#guia-alicante .guide-art span{font:italic 27px 'Cormorant Garamond',serif;color:#786548;z-index:1;text-align:center;padding:0 15px}
+#guia-alicante .guide-art.city{background:linear-gradient(145deg,#e9e3d2,#d7d9c8)}
+#guia-alicante .guide-art.sea{background:linear-gradient(145deg,#d9e3dd,#c4d6d3)}
+#guia-alicante .guide-art.coast{background:linear-gradient(145deg,#eeded0,#dfc9b5)}
+#guia-alicante .guide-day-body{padding:24px 23px 26px;display:flex;flex-direction:column;flex:1}
+#guia-alicante .guide-day-number{font-size:10px;letter-spacing:.2em;color:#A9823D;text-transform:uppercase}
+#guia-alicante .guide-day h4{font:30px/1.1 'Cormorant Garamond',serif;color:#665344;margin:8px 0 10px}
+#guia-alicante .guide-day p{font-size:13px;line-height:1.8;color:#667468;margin:0 0 16px}
+#guia-alicante .guide-day a,#guia-alicante .guide-place a{margin-top:auto;color:#987447;font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid #A9823D88;padding-bottom:4px;align-self:flex-start}
+#guia-alicante .guide-day a:hover,#guia-alicante .guide-place a:hover{text-decoration:none;color:#665344;border-color:#665344}
+#guia-alicante .guide-more{background:#e8e8d6;border-top:1px solid #345b4525;border-bottom:1px solid #345b4525;padding:54px 38px;margin:0 calc((1100px - 100vw)/2) 70px}
+#guia-alicante .guide-more-inner{max-width:1050px;margin:auto}
+#guia-alicante .guide-more h3{font:38px 'Cormorant Garamond',serif;color:#987447;text-align:center;margin:0 0 8px}
+#guia-alicante .guide-more>div>p{text-align:center;color:#68776c;font-size:13px;margin:0 auto 28px}
+#guia-alicante .guide-places{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+#guia-alicante .guide-place{padding:20px 18px;background:#f8f4e5;border:1px solid #A9823D40;display:flex;flex-direction:column;min-height:180px}
+#guia-alicante .guide-place .place-no{font-size:10px;letter-spacing:.18em;color:#A9823D}
+#guia-alicante .guide-place h4{font:26px 'Cormorant Garamond',serif;color:#665344;margin:8px 0}
+#guia-alicante .guide-place p{font-size:12px;line-height:1.7;color:#68776c;margin:0 0 17px}
+#guia-alicante .guide-no-car{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+#guia-alicante .guide-no-car-art{min-height:270px;background:linear-gradient(145deg,#e8e8d6,#d5dfd9);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+#guia-alicante .guide-no-car-art:before{content:"";position:absolute;width:220px;height:220px;border:1px solid #A9823D88;border-radius:50%}
+#guia-alicante .guide-no-car-art span{font:italic 36px 'Cormorant Garamond',serif;color:#786548;z-index:1;text-align:center}
+#guia-alicante .guide-no-car h3{font:38px 'Cormorant Garamond',serif;color:#987447;margin:0 0 12px}
+#guia-alicante .guide-no-car p,#guia-alicante .guide-no-car li{font-size:13px;line-height:1.85;color:#68776c}
+#guia-alicante .guide-no-car ul{padding-left:18px;margin:12px 0 18px}
+#guia-alicante .guide-transport-link{display:inline-block;color:#987447;text-decoration:none;font-size:11px;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid #A9823D88;padding-bottom:4px}
+#guia-alicante .guide-note{margin-top:42px;text-align:center;font:italic 17px/1.6 'Cormorant Garamond',serif;color:#8b7968}
+@media(max-width:760px){
+#guia-alicante{padding:66px 20px}
+#guia-alicante .guide-days{grid-template-columns:1fr;gap:16px;margin-bottom:55px}
+#guia-alicante .guide-art{height:135px}
+#guia-alicante .guide-more{margin:0 -20px 55px;padding:42px 20px}
+#guia-alicante .guide-places{grid-template-columns:repeat(2,minmax(0,1fr))}
+#guia-alicante .guide-no-car{grid-template-columns:1fr;gap:22px}
+#guia-alicante .guide-no-car-art{min-height:190px}
+#guia-alicante .guide-subtitle h3,#guia-alicante .guide-more h3,#guia-alicante .guide-no-car h3{font-size:32px}
+}
+@media(max-width:420px){#guia-alicante .guide-places{grid-template-columns:1fr}}
+</style>
+
+</head><body><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#guia-alicante">Descubre Alicante</a><a href="#dress-code">Dress code</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-invitation-image-wrap">
     <img class="cover-invitation-image" src="Invitación de boda en acuarela floral.png" alt="Invitación de boda en acuarela floral"/>
   </div>
@@ -1488,6 +1546,102 @@ body.page-scrolled header{transform:translateY(0)!important}
   </div>
 </section>
 <section class="travel" id="recomendaciones"><div class="section"><div class="section-heading"><p data-i="travelKicker">Información práctica</p><h2 data-i="travelTitle">Cómo llegar y alojarse</h2></div><div class="venue-grid travel-layout"><article class="venue"><div class="type">En avión</div><h3>Aeropuerto de Alicante-Elche (ALC)</h3><p>El aeropuerto más cercano es el de Alicante-Elche Miguel Hernández. Desde allí podéis llegar a Sant Joan d'Alacant en taxi, coche o transporte público.</p></article><article class="venue"><div class="type">En coche</div><h3>Cómo llegar al recinto</h3><p>Más arriba se encuentra el mapa para llegar a la finca. En ella se puede aparcar perfectamente. El espacio de aparcamiento es privado para la celebración.</p></article><article class="venue"><div class="type">Alojamiento</div><h3>Dónde alojarse</h3><p>Podéis buscar alojamiento en Sant Joan d'Alacant, Playa de San Juan o Alicante. Más adelante añadiremos recomendaciones concretas.</p></article></div><div class="wedding-hotel-ending"><div class="wedding-thanks"><img class="venice-thanks-bg" src="Selfi%20de%20pareja%20junto%20al%20mar%20en%20acuarela.png?v=68f1f9b" alt="" aria-hidden="true"/><div class="wedding-thanks-text"><h2 data-es="¡Gracias!" data-pt="Obrigado!">¡Gracias!</h2><p data-es="¡Os esperamos el 28 de agosto de 2027 en Sant Joan d'Alacant!" data-pt="Esperamos por vocês no dia 28 de agosto de 2027 em Sant Joan d'Alacant!">¡Os esperamos el 28 de agosto de 2027 en Alicante!</p><span aria-hidden="true" class="wedding-heart">♡</span></div></div></div></div></section>
+
+<section class="section" id="guia-alicante">
+  <div class="guide-intro">
+    <p class="guide-kicker">Teresa &amp; Alberto · Agosto 2027</p>
+    <h2>Descubre Alicante</h2>
+    <p class="guide-lead">Unos días junto al Mediterráneo</p>
+    <div class="guide-rule"></div>
+    <p class="guide-copy">Ya que venís a celebrar con nosotros, ¿por qué no aprovechar para descubrir algunos de los rincones que hacen especial esta tierra? Hemos preparado unas ideas para disfrutar de Alicante a vuestro ritmo.</p>
+  </div>
+
+  <div class="guide-subtitle">
+    <h3>Tres días para disfrutar</h3>
+    <p>Una pequeña ruta para vuestro fin de semana</p>
+  </div>
+  <div class="guide-days">
+    <article class="guide-day">
+      <div class="guide-art city"><span>Alicante<br/>ciudad</span></div>
+      <div class="guide-day-body">
+        <span class="guide-day-number">01 · Historia y ambiente</span>
+        <h4>Alicante, entre calles y miradores</h4>
+        <p>Perdeos por el barrio de Santa Cruz, pasead por la Explanada y el puerto, y subid al Castillo de Santa Bárbara para disfrutar de las vistas de la ciudad y del Mediterráneo. Terminad el día con una cena en el centro.</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Casco+Antiguo+Alicante" target="_blank" rel="noopener">Explorar Alicante ↗</a>
+      </div>
+    </article>
+    <article class="guide-day">
+      <div class="guide-art sea"><span>Mar y<br/>arroz</span></div>
+      <div class="guide-day-body">
+        <span class="guide-day-number">02 · Sol y gastronomía</span>
+        <h4>Playa de San Juan y Muchavista</h4>
+        <p>Un día para bajar el ritmo: arena fina, un baño en el mar y un paseo junto a la costa. Podéis alargar la jornada con un buen arroz alicantino o una terraza frente al mar.</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Playa+de+San+Juan+Alicante" target="_blank" rel="noopener">Ver la playa ↗</a>
+      </div>
+    </article>
+    <article class="guide-day">
+      <div class="guide-art coast"><span>La Costa<br/>Blanca</span></div>
+      <div class="guide-day-body">
+        <span class="guide-day-number">03 · Pueblos con encanto</span>
+        <h4>Villajoyosa</h4>
+        <p>Descubrid sus casas de colores junto al mar, el paseo marítimo y sus calles llenas de personalidad. Un plan perfecto para combinar paseo, playa y gastronomía.</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Villajoyosa+Alicante" target="_blank" rel="noopener">Descubrir Villajoyosa ↗</a>
+      </div>
+    </article>
+  </div>
+
+  <div class="guide-more">
+    <div class="guide-more-inner">
+      <h3>¿Os quedáis más días?</h3>
+      <p>Si tenéis algo más de tiempo, aquí van cuatro escapadas que merecen la pena.</p>
+      <div class="guide-places">
+        <article class="guide-place">
+          <span class="place-no">01 · MAR</span>
+          <h4>Altea</h4>
+          <p>Casitas blancas, calles empedradas, cúpula azul y preciosos miradores al Mediterráneo.</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Altea+Alicante" target="_blank" rel="noopener">Ver ubicación ↗</a>
+        </article>
+        <article class="guide-place">
+          <span class="place-no">02 · MONTAÑA</span>
+          <h4>Guadalest</h4>
+          <p>Un pequeño pueblo entre montañas, con un castillo, callejuelas y vistas al embalse.</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=El+Castell+de+Guadalest" target="_blank" rel="noopener">Ver ubicación ↗</a>
+        </article>
+        <article class="guide-place">
+          <span class="place-no">03 · ISLA</span>
+          <h4>Tabarca</h4>
+          <p>Una escapada en barco para pasear por la isla y disfrutar de sus aguas y calas.</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Isla+de+Tabarca+Alicante" target="_blank" rel="noopener">Ver ubicación ↗</a>
+        </article>
+        <article class="guide-place">
+          <span class="place-no">04 · COSTA</span>
+          <h4>Calpe</h4>
+          <p>El Peñón de Ifach, playas amplias y un bonito paseo junto al mar.</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Calpe+Alicante" target="_blank" rel="noopener">Ver ubicación ↗</a>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <div class="guide-no-car">
+    <div class="guide-no-car-art"><span>También<br/>sin coche</span></div>
+    <div>
+      <p class="guide-day-number">Moverse por la zona</p>
+      <h3>¿Venís sin coche?</h3>
+      <p>¡No os preocupéis! Podéis disfrutar de varios de nuestros planes utilizando el transporte público:</p>
+      <ul>
+        <li><strong>Alicante:</strong> el centro histórico, la Explanada y el puerto se recorren fácilmente a pie.</li>
+        <li><strong>Playa de San Juan:</strong> las líneas 4 y 5 del TRAM conectan con la zona de la playa.</li>
+        <li><strong>El Campello y Villajoyosa:</strong> podéis llegar en TRAM; la línea 1 continúa hacia Benidorm y pasa por Villajoyosa.</li>
+        <li><strong>Tabarca:</strong> hay barcos desde el puerto de Alicante; conviene consultar horarios y reservar con antelación.</li>
+      </ul>
+      <a class="guide-transport-link" href="https://www.tramalacant.es/" target="_blank" rel="noopener">Consultar TRAM de Alicante ↗</a>
+      <p style="font-size:11px;margin-top:12px">Para lugares como Guadalest, lo más práctico suele ser disponer de coche o contratar una excursión organizada.</p>
+    </div>
+  </div>
+  <p class="guide-note">Esperamos que disfrutéis de estos días tanto como nosotros disfrutamos compartiéndolos con vosotros.<br/><span style="color:#A9823D">Teresa &amp; Alberto</span></p>
+</section>
+
 <section class="section" id="asistencia">
   <div class="section-heading">
     <p>Nos encantará contar contigo</p>
