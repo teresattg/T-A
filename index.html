@@ -1563,6 +1563,31 @@ body.page-scrolled header{transform:translateY(0)!important}
 #guia-alicante .guide-no-car-art{background-image:none!important;background-color:#e8e8d6!important}
 #guia-alicante .guide-no-car-art:before{display:none!important} #guia-alicante .guide-no-car-art{border:0!important;outline:0!important;box-shadow:none!important;background-image:none!important}
 </style>
+<style id="discover-alicante-full-image-framing">
+/* Mostrar las acuarelas completas, sin recortar sus bordes ni motivos */
+#guia-alicante .guide-art{
+  height:auto!important;
+  aspect-ratio:3 / 4!important;
+  background-size:contain!important;
+  background-position:center!important;
+  background-repeat:no-repeat!important;
+  background-color:#f8f4e5!important;
+}
+#guia-alicante .guide-more .guide-place .place-image{
+  height:auto!important;
+  min-height:0!important;
+  flex:0 0 auto!important;
+  aspect-ratio:3 / 4!important;
+  background-size:contain!important;
+  background-position:center!important;
+  background-repeat:no-repeat!important;
+  background-color:#f8f4e5!important;
+}
+@media(max-width:760px){
+  #guia-alicante .guide-art{aspect-ratio:3 / 4!important}
+  #guia-alicante .guide-more .guide-place .place-image{aspect-ratio:3 / 4!important}
+}
+</style>
 </head><body><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#guia-alicante">Descubre Alicante</a><a href="#dress-code">Dress code</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-invitation-image-wrap">
     <img class="cover-invitation-image" src="Invitación de boda en acuarela floral.png" alt="Invitación de boda en acuarela floral"/>
