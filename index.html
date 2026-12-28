@@ -2043,39 +2043,56 @@ header .nav>a.mark .amp{
 
 
 <style id="hero-sky-caption-soft-edge">
-/* Texto en la zona superior y fotografía fundida con el fondo arena */
+/* Portada: texto superpuesto en el cielo, sin quedar debajo de la fotografía */
 #inicio.hero{
-  background:#DFD0B8!important;
+  position:relative!important;
+  width:100%!important;height:100svh!important;min-height:100svh!important;
+  padding:0!important;overflow:hidden!important;
+  display:block!important;background:#DFD0B8!important;
 }
 #inicio .cover-invitation-image-wrap{
-  background:#DFD0B8!important;
-  -webkit-mask-image:radial-gradient(ellipse 78% 72% at 50% 47%,
-    #000 48%,rgba(0,0,0,.96) 61%,rgba(0,0,0,.72) 75%,
-    rgba(0,0,0,.30) 88%,transparent 100%)!important;
-  mask-image:radial-gradient(ellipse 78% 72% at 50% 47%,
-    #000 48%,rgba(0,0,0,.96) 61%,rgba(0,0,0,.72) 75%,
-    rgba(0,0,0,.30) 88%,transparent 100%)!important;
+  position:absolute!important;inset:0!important;
+  width:100%!important;height:100%!important;max-width:none!important;
+  margin:0!important;padding:0!important;display:block!important;
+  overflow:hidden!important;background:#DFD0B8!important;
+  -webkit-mask-image:none!important;mask-image:none!important;
 }
 #inicio img.cover-invitation-image{
-  opacity:.82!important;
-  -webkit-mask-image:none!important;
-  mask-image:none!important;
+  position:absolute!important;inset:0!important;z-index:1!important;
+  display:block!important;width:100%!important;height:100%!important;
+  max-width:none!important;max-height:none!important;
+  object-fit:cover!important;object-position:center center!important;
+  margin:0!important;opacity:.82!important;
+  -webkit-mask-image:radial-gradient(ellipse 82% 76% at 50% 53%,
+    #000 48%,rgba(0,0,0,.96) 61%,rgba(0,0,0,.72) 75%,
+    rgba(0,0,0,.30) 88%,transparent 100%)!important;
+  mask-image:radial-gradient(ellipse 82% 76% at 50% 53%,
+    #000 48%,rgba(0,0,0,.96) 61%,rgba(0,0,0,.72) 75%,
+    rgba(0,0,0,.30) 88%,transparent 100%)!important;
 }
 #inicio .hero-cover-caption{
+  position:absolute!important;z-index:5!important;
   top:clamp(22px,4.5vh,58px)!important;
-  left:0!important;right:0!important;
-  padding:0 18px!important;
+  left:0!important;right:0!important;bottom:auto!important;
+  display:block!important;width:100%!important;
+  margin:0!important;padding:0 18px!important;
+  transform:none!important;text-align:center!important;
+  pointer-events:none!important;
+}
+#inicio .hero-cover-names,#inicio .hero-cover-date{
+  position:relative!important;display:block!important;
 }
 @media(max-width:700px){
-  #inicio .cover-invitation-image-wrap{
-    -webkit-mask-image:radial-gradient(ellipse 88% 76% at 50% 45%,
+  #inicio.hero{height:88svh!important;min-height:88svh!important}
+  #inicio img.cover-invitation-image{
+    -webkit-mask-image:radial-gradient(ellipse 88% 76% at 50% 53%,
       #000 43%,rgba(0,0,0,.95) 58%,rgba(0,0,0,.68) 74%,
       rgba(0,0,0,.25) 89%,transparent 100%)!important;
-    mask-image:radial-gradient(ellipse 88% 76% at 50% 45%,
+    mask-image:radial-gradient(ellipse 88% 76% at 50% 53%,
       #000 43%,rgba(0,0,0,.95) 58%,rgba(0,0,0,.68) 74%,
       rgba(0,0,0,.25) 89%,transparent 100%)!important;
+    opacity:.84!important;
   }
-  #inicio img.cover-invitation-image{opacity:.84!important}
   #inicio .hero-cover-caption{top:clamp(16px,3.5vh,34px)!important;padding:0 10px!important}
 }
 </style>
