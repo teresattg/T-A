@@ -2001,6 +2001,38 @@ body.page-scrolled header{transform:translateY(0)!important}
 }
 </style>
 
+
+<style id="header-logo-spacing-fix">
+header .nav>a.mark{
+  display:inline-flex!important;
+  align-items:baseline!important;
+  justify-content:center!important;
+  gap:.10em!important;
+  white-space:nowrap!important;
+  letter-spacing:0!important;
+  transform:none!important;
+  font-kerning:none!important;
+}
+header .nav>a.mark .mark-letter{
+  display:inline-block!important;
+  position:static!important;
+  margin:0!important;
+  padding:0!important;
+  transform:none!important;
+  letter-spacing:0!important;
+}
+header .nav>a.mark .amp{
+  display:inline-block!important;
+  position:static!important;
+  margin:0 .02em!important;
+  padding:0!important;
+  transform:none!important;
+  font-size:.78em!important;
+  line-height:1!important;
+  vertical-align:baseline!important;
+}
+</style>
+
 </head><body>
 <div class="envelope-gateway" id="envelope-gateway">
   <div class="envelope-scene">
@@ -2018,7 +2050,7 @@ body.page-scrolled header{transform:translateY(0)!important}
   </div>
 </div>
 
-<header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#guia-alicante">Descubre Alicante</a><a href="#dress-code">Dress code</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
+<header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio"><span class="mark-letter">T</span><span class="amp">&amp;</span><span class="mark-letter">A</span></a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#guia-alicante">Descubre Alicante</a><a href="#dress-code">Dress code</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-invitation-image-wrap">
     <img class="cover-invitation-image" src="./Abrazo%20y%20beso%20frente%20al%20mar.png" alt="Abrazo y beso frente al mar"/><div class="hero-cover-caption"><div class="hero-cover-names">Teresa <span>&amp;</span> Alberto</div><div class="hero-cover-date">28 · 08 · 2027</div></div>
   </div>
