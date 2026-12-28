@@ -2186,15 +2186,17 @@ header .nav>a.mark .amp{
 #envelope-gateway .envelope-card img{
   display:block!important;
   width:100%!important;height:100%!important;
-  object-fit:contain!important;
+  object-fit:cover!important;
   background:transparent!important;
   border:0!important;outline:0!important;box-shadow:none!important;
-  -webkit-mask-image:radial-gradient(ellipse 83% 82% at 50% 49%,
-    #000 48%,rgba(0,0,0,.98) 59%,rgba(0,0,0,.86) 70%,
-    rgba(0,0,0,.58) 81%,rgba(0,0,0,.24) 91%,transparent 100%)!important;
-  mask-image:radial-gradient(ellipse 83% 82% at 50% 49%,
-    #000 48%,rgba(0,0,0,.98) 59%,rgba(0,0,0,.86) 70%,
-    rgba(0,0,0,.58) 81%,rgba(0,0,0,.24) 91%,transparent 100%)!important;
+  /* Integra el papel claro de la acuarela con el fondo salvia y suaviza el perímetro */
+  mix-blend-mode:multiply!important;
+  -webkit-mask-image:radial-gradient(ellipse 92% 91% at 50% 49%,
+    #000 38%,rgba(0,0,0,.98) 51%,rgba(0,0,0,.82) 66%,
+    rgba(0,0,0,.48) 80%,rgba(0,0,0,.16) 93%,transparent 100%)!important;
+  mask-image:radial-gradient(ellipse 92% 91% at 50% 49%,
+    #000 38%,rgba(0,0,0,.98) 51%,rgba(0,0,0,.82) 66%,
+    rgba(0,0,0,.48) 80%,rgba(0,0,0,.16) 93%,transparent 100%)!important;
 }
 </style>
 
