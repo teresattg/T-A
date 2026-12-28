@@ -1531,28 +1531,22 @@ body.page-scrolled header{transform:translateY(0)!important}
 #guia-alicante .guide-restaurant span{grid-column:1/3;font-size:11px;line-height:1.55;color:#68776c}
 #guia-alicante .guide-restaurant a{grid-column:2;grid-row:1;margin:0!important;align-self:center!important;font-size:9px!important;white-space:nowrap}
 #guia-alicante .guide-day .guide-tip{font-size:11px!important;line-height:1.6!important;font-style:italic;color:#8b7968!important;margin:0 0 14px!important}
-</style><style id="fix-discover-alicante-images">
-/* Mostrar las fotografías de las cuatro recomendaciones aunque exista un reset global de imágenes */
-#guia-alicante .guide-more .guide-places .guide-place > img{
+</style><style id="discover-alicante-watercolor-cards">
+#guia-alicante .guide-more .guide-place .place-image{
   display:block!important;
-  visibility:visible!important;
-  opacity:1!important;
-  position:relative!important;
   width:100%!important;
-  max-width:100%!important;
   height:158px!important;
-  max-height:none!important;
-  object-fit:cover!important;
-  object-position:center!important;
-  margin:0!important;
-  padding:0!important;
-  border:0!important;
-  border-radius:0!important;
-  -webkit-mask-image:none!important;
-  mask-image:none!important;
-  filter:none!important;
+  min-height:158px!important;
+  flex:0 0 158px!important;
+  background-image:url('assets/alicante-recommendations-watercolor-grid.webp')!important;
+  background-repeat:no-repeat!important;
+  background-size:200% 200%!important;
+  background-color:#e9e3d2!important;
 }
-#guia-alicante .guide-more .guide-place{overflow:hidden!important}
+#guia-alicante .guide-more .guide-place .place-altea{background-position:0 0!important}
+#guia-alicante .guide-more .guide-place .place-guadalest{background-position:100% 0!important}
+#guia-alicante .guide-more .guide-place .place-tabarca{background-position:0 100%!important}
+#guia-alicante .guide-more .guide-place .place-calpe{background-position:100% 100%!important}
 </style>
 </head><body><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#guia-alicante">Descubre Alicante</a><a href="#dress-code">Dress code</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-invitation-image-wrap">
@@ -1655,7 +1649,7 @@ body.page-scrolled header{transform:translateY(0)!important}
       <p>Si tenéis algo más de tiempo, aquí van cuatro escapadas que merecen la pena.</p>
       <div class="guide-places">
         <article class="guide-place">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Altea_Iglesia.JPG/1280px-Altea_Iglesia.JPG" alt="Cúpula azul de la iglesia de Altea y casco antiguo" loading="eager" decoding="async" referrerpolicy="no-referrer" style="display:block!important;width:100%!important;height:158px!important;object-fit:cover!important;"/>
+          <div class="place-image place-altea" role="img" aria-label="Ilustración en acuarela del casco antiguo de Altea y su cúpula azul"></div>
           <div class="place-copy"><span class="place-no">01 · MAR</span>
           <h4>Altea</h4>
           <p>Casitas blancas, calles empedradas, cúpula azul y preciosos miradores al Mediterráneo.</p>
@@ -1663,7 +1657,7 @@ body.page-scrolled header{transform:translateY(0)!important}
           <a href="https://www.google.com/maps/search/?api=1&amp;query=Altea+Alicante" target="_blank" rel="noopener">Ver ubicación ↗</a></div>
         </article>
         <article class="guide-place">
-          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Guadalest%2C_Alicante%2C_Espa%C3%B1a%2C_2023-01-21%2C_DD_04.jpg/1280px-Guadalest%2C_Alicante%2C_Espa%C3%B1a%2C_2023-01-21%2C_DD_04.jpg" alt="Castillo del Rey sobre las rocas de Guadalest" loading="eager" decoding="async"/>
+          <div class="place-image place-guadalest" role="img" aria-label="Ilustración en acuarela del castillo y el embalse de Guadalest"></div>
           <div class="place-copy"><span class="place-no">02 · MONTAÑA</span>
           <h4>Guadalest</h4>
           <p>Un pequeño pueblo entre montañas, con un castillo, callejuelas y vistas al embalse.</p>
@@ -1671,7 +1665,7 @@ body.page-scrolled header{transform:translateY(0)!important}
           <a href="https://www.google.com/maps/search/?api=1&amp;query=El+Castell+de+Guadalest" target="_blank" rel="noopener">Ver ubicación ↗</a></div>
         </article>
         <article class="guide-place">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Tabarca_%282005%29.jpg" alt="Vista de la isla de Tabarca junto al mar" loading="eager" decoding="async"/>
+          <div class="place-image place-tabarca" role="img" aria-label="Ilustración en acuarela de la isla de Tabarca y sus aguas turquesas"></div>
           <div class="place-copy"><span class="place-no">03 · ISLA</span>
           <h4>Tabarca</h4>
           <p>Una escapada en barco para pasear por la isla y disfrutar de sus aguas y calas.</p>
@@ -1679,7 +1673,7 @@ body.page-scrolled header{transform:translateY(0)!important}
           <a href="https://www.google.com/maps/search/?api=1&amp;query=Isla+de+Tabarca+Alicante" target="_blank" rel="noopener">Ver ubicación ↗</a></div>
         </article>
         <article class="guide-place">
-          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Pe%C3%B1%C3%B3n_de_Ifach%2C_Calpe%2C_Espa%C3%B1a%2C_2014-07-01%2C_DD_01.JPG/1280px-Pe%C3%B1%C3%B3n_de_Ifach%2C_Calpe%2C_Espa%C3%B1a%2C_2014-07-01%2C_DD_01.JPG" alt="Vista de Calpe y el Peñón de Ifach desde la costa" loading="eager" decoding="async"/>
+          <div class="place-image place-calpe" role="img" aria-label="Ilustración en acuarela del Peñón de Ifach y la costa de Calpe"></div>
           <div class="place-copy"><span class="place-no">04 · COSTA</span>
           <h4>Calpe</h4>
           <p>El Peñón de Ifach, playas amplias y un bonito paseo junto al mar.</p>
