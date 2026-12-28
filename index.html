@@ -1726,6 +1726,11 @@ body.page-scrolled header{transform:translateY(0)!important}
 @media(max-width:600px){.envelope{width:100vw;height:100svh;min-height:0}.envelope-address{bottom:11%}.envelope-address span{font-size:23px}.envelope-seal{width:76px;height:76px}.envelope-instruction{font-size:18px;margin:17px 12px 10px}}
 @media(prefers-reduced-motion:reduce){.envelope-gateway,.envelope-flap,.envelope-card,.envelope-seal{transition:none!important}}
 </style>
+<style id="temporary-access-recovery">
+/* Recuperación temporal: mantener accesible el contenido mientras se rehace la portada */
+#envelope-gateway{display:none!important;visibility:hidden!important;pointer-events:none!important}
+body header{transform:translateY(0)!important;visibility:visible!important}
+</style>
 </head><body>
 <div class="envelope-gateway" id="envelope-gateway" aria-label="Abrir invitación de boda">
   <div class="envelope-scene">
