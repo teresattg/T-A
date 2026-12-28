@@ -1690,7 +1690,49 @@ body.page-scrolled header{transform:translateY(0)!important}
 @media(max-width:700px){#recomendaciones .hotel-guide{padding:20px 16px!important;margin:18px -20px 8px!important}#recomendaciones .hotel-guide-group{margin-bottom:12px!important}#recomendaciones .hotel-guide-group h4{font-size:23px!important}}
 
 </style>
-</head><body><header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#guia-alicante">Descubre Alicante</a><a href="#dress-code">Dress code</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
+
+<style id="interactive-envelope-cover">
+.envelope-gateway{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:24px;background:#f8f4e9;transition:opacity .85s ease,visibility .85s ease}
+.envelope-gateway:before,.envelope-gateway:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #b88d5b22;border-radius:50%;pointer-events:none}
+.envelope-gateway:before{top:-145px;left:-110px}.envelope-gateway:after{right:-130px;bottom:-150px}
+.envelope-scene{width:min(560px,100%);display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
+.envelope-kicker{font:11px 'Nunito Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#9b7952;margin:0 0 34px}
+.envelope{position:relative;width:min(420px,84vw);height:min(285px,58vw);min-height:205px;perspective:1200px;filter:drop-shadow(0 16px 18px #66513b20)}
+.envelope-back{position:absolute;inset:0;background:#e8d9c2;border:1px solid #c9b18f;border-radius:3px}
+.envelope-card{position:absolute;z-index:2;left:8%;top:5%;width:84%;height:90%;overflow:hidden;background:#fffdf6;box-shadow:0 3px 14px #4b3b2b20;transition:transform 1.15s cubic-bezier(.2,.75,.2,1),opacity .7s ease;transform:translateY(12%);opacity:.0}
+.envelope-card img{width:100%;height:100%;object-fit:contain;display:block}
+.envelope-front{position:absolute;inset:0;z-index:3;background:linear-gradient(145deg,#eee2cf,#ddc8a9);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border:1px solid #c9b18f}
+.envelope-flap{position:absolute;z-index:4;inset:0 0 auto;height:62%;background:linear-gradient(160deg,#f3e8d6,#dfc9aa);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;transition:transform .9s cubic-bezier(.2,.7,.2,1);backface-visibility:hidden}
+.envelope-seal{position:absolute;z-index:5;left:50%;top:53%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#a9823d;color:#fff8e9;font:19px 'Cormorant Garamond',serif;box-shadow:0 2px 6px #59452e30;transition:opacity .3s ease}
+.envelope-seal span{font-size:13px;margin:0 1px}
+.envelope-instruction{font:italic 22px 'Cormorant Garamond',serif;color:#806044;margin:25px 0 17px}
+.envelope-open,.envelope-enter{border:1px solid #a9823d;background:transparent;color:#806044;padding:12px 27px;font:11px 'Nunito Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;transition:background .25s,color .25s}
+.envelope-open:hover,.envelope-enter:hover{background:#a9823d;color:#fff}
+.envelope-gateway.is-open .envelope-flap{transform:rotateX(180deg)}
+.envelope-gateway.is-open .envelope-seal{opacity:0}
+.envelope-gateway.is-open .envelope-card{transform:translateY(-34%);opacity:1}
+.envelope-gateway.is-open .envelope-front{opacity:.94}
+.envelope-gateway.is-entered{opacity:0;visibility:hidden;pointer-events:none}
+@media(max-width:600px){.envelope-gateway{padding:18px}.envelope{width:min(360px,88vw);height:60vw;min-height:190px}.envelope-kicker{margin-bottom:28px}.envelope-instruction{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.envelope-gateway,.envelope-flap,.envelope-card,.envelope-seal{transition:none!important}}
+</style>
+</head><body>
+<div class="envelope-gateway" id="envelope-gateway" aria-label="Abrir invitación de boda">
+  <div class="envelope-scene">
+    <p class="envelope-kicker">Una invitación especial</p>
+    <div class="envelope" id="wedding-envelope">
+      <div class="envelope-back"></div>
+      <div class="envelope-card"><img src="Invitación de boda en acuarela floral.png" alt="Invitación de boda de Teresa y Alberto"/></div>
+      <div class="envelope-front"></div>
+      <div class="envelope-flap"></div>
+      <div class="envelope-seal">T<span>&amp;</span>A</div>
+    </div>
+    <p class="envelope-instruction">Con cariño, para vosotros</p>
+    <button class="envelope-open" id="envelope-open" type="button">Abrir invitación</button>
+    <button class="envelope-enter" id="envelope-enter" type="button" hidden>Entrar</button>
+  </div>
+</div>
+<header><nav class="nav"><a aria-label="T&amp;A" class="mark" href="#inicio">T<span class="amp">&amp;</span>A</a><div class="links"><a data-i="navProgram" href="#programa">Programa</a><a data-i="navPlaces" href="#lugares">Lugar</a><a data-i="navTravel" href="#recomendaciones">Información</a><a href="#guia-alicante">Descubre Alicante</a><a href="#dress-code">Dress code</a><a href="#asistencia">Asistencia</a></div></nav></header><main><section class="hero" id="inicio">
   <div class="cover-invitation-image-wrap">
     <img class="cover-invitation-image" src="Invitación de boda en acuarela floral.png" alt="Invitación de boda en acuarela floral"/>
   </div>
@@ -2014,6 +2056,24 @@ body.page-scrolled header{transform:translateY(0)!important}
  window.addEventListener('scroll',update,{passive:true});
  window.addEventListener('pageshow',update);
  update();
+})();
+</script>
+
+<script id="interactive-envelope-actions">
+(function(){
+ const gateway=document.getElementById('envelope-gateway');
+ const openButton=document.getElementById('envelope-open');
+ const enterButton=document.getElementById('envelope-enter');
+ if(!gateway||!openButton||!enterButton)return;
+ openButton.addEventListener('click',function(){
+   gateway.classList.add('is-open');
+   openButton.hidden=true;
+   window.setTimeout(function(){enterButton.hidden=false;},850);
+ });
+ enterButton.addEventListener('click',function(){
+   gateway.classList.add('is-entered');
+   document.body.classList.add('page-scrolled');
+ });
 })();
 </script>
 </body></html>
