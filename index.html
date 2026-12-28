@@ -1742,6 +1742,12 @@ body.page-scrolled header{transform:translateY(0)!important}
 #envelope-gateway .envelope-card{z-index:1!important}
 #envelope-gateway.is-open .envelope-card{z-index:7!important}
 #envelope-gateway .envelope-seal{z-index:8!important;pointer-events:auto!important}
+/* El estado final debe poder ocultar el overlay y devolver el control a la web */
+#envelope-gateway.is-entered{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+#envelope-gateway.is-open .envelope-card{opacity:1!important;z-index:7!important}
+#envelope-gateway.is-open .envelope-left-fold,
+#envelope-gateway.is-open .envelope-right-fold,
+#envelope-gateway.is-open .envelope-bottom-fold{opacity:0!important}
 </style>
 </head><body>
 <div class="envelope-gateway" id="envelope-gateway" aria-label="Abrir invitación de boda">
