@@ -2211,6 +2211,62 @@ header .nav>a.mark .amp{
 }
 </style>
 
+
+<style id="main-cover-final-correction">
+/* Portada principal: fotografía a color, bordes muy suaves integrados en el fondo arena */
+#inicio.hero{
+  position:relative!important;
+  background:#DFD0B8!important;
+  overflow:hidden!important;
+}
+#inicio .cover-invitation-image-wrap{
+  position:absolute!important;inset:0!important;
+  width:100%!important;height:100%!important;
+  overflow:hidden!important;background:#DFD0B8!important;
+}
+#inicio img.cover-invitation-image{
+  position:absolute!important;inset:0!important;
+  width:100%!important;height:100%!important;
+  object-fit:cover!important;object-position:center center!important;
+  opacity:1!important;filter:none!important;
+  mix-blend-mode:normal!important;
+  -webkit-mask-image:radial-gradient(ellipse 96% 88% at 50% 49%,
+    #000 43%,rgba(0,0,0,.98) 55%,rgba(0,0,0,.88) 67%,
+    rgba(0,0,0,.62) 79%,rgba(0,0,0,.28) 91%,transparent 100%)!important;
+  mask-image:radial-gradient(ellipse 96% 88% at 50% 49%,
+    #000 43%,rgba(0,0,0,.98) 55%,rgba(0,0,0,.88) 67%,
+    rgba(0,0,0,.62) 79%,rgba(0,0,0,.28) 91%,transparent 100%)!important;
+}
+#inicio .hero-cover-caption{
+  position:absolute!important;z-index:20!important;
+  top:clamp(20px,4vh,48px)!important;
+  left:0!important;right:0!important;bottom:auto!important;
+  display:block!important;width:100%!important;
+  margin:0!important;padding:0 16px!important;
+  text-align:center!important;transform:none!important;
+  pointer-events:none!important;
+  color:#fff8ec!important;
+  text-shadow:0 2px 12px rgba(35,47,49,.48),0 1px 3px rgba(35,47,49,.65)!important;
+}
+#inicio .hero-cover-names,#inicio .hero-cover-date{
+  position:relative!important;display:block!important;
+}
+#inicio .hero-cover-names{color:#fff8ec!important}
+#inicio .hero-cover-date{color:#fff8ec!important}
+@media(max-width:700px){
+  #inicio.hero{height:88svh!important;min-height:88svh!important}
+  #inicio .hero-cover-caption{top:clamp(16px,3.5vh,32px)!important;padding:0 8px!important}
+  #inicio img.cover-invitation-image{
+    -webkit-mask-image:radial-gradient(ellipse 100% 89% at 50% 49%,
+      #000 40%,rgba(0,0,0,.97) 54%,rgba(0,0,0,.86) 67%,
+      rgba(0,0,0,.58) 80%,rgba(0,0,0,.24) 92%,transparent 100%)!important;
+    mask-image:radial-gradient(ellipse 100% 89% at 50% 49%,
+      #000 40%,rgba(0,0,0,.97) 54%,rgba(0,0,0,.86) 67%,
+      rgba(0,0,0,.58) 80%,rgba(0,0,0,.24) 92%,transparent 100%)!important;
+  }
+}
+</style>
+
 </head><body>
 <div class="envelope-gateway" id="envelope-gateway">
   <div class="envelope-scene">
