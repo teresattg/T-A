@@ -1692,44 +1692,48 @@ body.page-scrolled header{transform:translateY(0)!important}
 </style>
 
 <style id="interactive-envelope-cover">
-.envelope-gateway{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:24px;background:#f7f2e7;transition:opacity .85s ease,visibility .85s ease;overflow:hidden}
-.envelope-gateway:before,.envelope-gateway:after{content:"";position:absolute;width:34vw;height:34vw;min-width:190px;min-height:190px;border:1px solid #a9823d20;border-radius:50%;pointer-events:none}
-.envelope-gateway:before{top:-19vw;left:-15vw}.envelope-gateway:after{right:-19vw;bottom:-19vw}
-.envelope-scene{width:min(560px,100%);display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;z-index:1}
-.envelope-kicker{font:11px 'Nunito Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#9b7952;margin:0 0 42px}
-.envelope{position:relative;width:min(440px,84vw);height:min(292px,56vw);min-height:205px;perspective:1500px;filter:drop-shadow(0 20px 22px #59452e30);isolation:isolate}
-.envelope-back{position:absolute;inset:0;z-index:0;border:1px solid #bba98e;background:radial-gradient(ellipse at 30% 20%,#f0e9dc 0,#e5dccd 55%,#d7cbb8 100%);border-radius:3px}
-.envelope-back:after{content:"";position:absolute;inset:0;opacity:.18;background:repeating-linear-gradient(0deg,#fff8 0,#fff8 1px,transparent 1px,transparent 4px);pointer-events:none}
-.envelope-card{position:absolute;z-index:1;left:8%;top:5%;width:84%;height:90%;overflow:hidden;background:#fffdf6;box-shadow:0 4px 18px #4b3b2b30;transition:transform 1.35s cubic-bezier(.2,.75,.2,1),opacity .8s ease;transform:translateY(17%) scale(.94);opacity:0}
+.envelope-gateway{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:0;background:#f4f0e7;transition:opacity .8s ease,visibility .8s ease;overflow:hidden}
+.envelope-scene{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative}
+.envelope{position:relative;width:min(540px,100vw);height:min(760px,100svh);min-height:570px;perspective:1600px;overflow:hidden;background:#aeb8a4;isolation:isolate;box-shadow:0 12px 40px #4d554333}
+.envelope-back{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,#c0c8b7 0,#aeb9a6 56%,#9ba991 100%)}
+.envelope-back:after{content:"";position:absolute;inset:0;opacity:.15;background:repeating-linear-gradient(0deg,#fff8 0,#fff8 1px,transparent 1px,transparent 4px)}
+.envelope-card{position:absolute;z-index:1;left:5%;top:8%;width:90%;height:84%;background:#fbf8ef;overflow:hidden;opacity:0;transform:translateY(12%) scale(.96);transition:transform 1.3s cubic-bezier(.2,.75,.2,1),opacity .8s ease;box-shadow:0 5px 25px #35402d35}
 .envelope-card img{width:100%;height:100%;object-fit:contain;display:block}
-.envelope-side-folds{position:absolute;inset:0;z-index:2;background:linear-gradient(145deg,#eee7da,#ddd2c0);clip-path:polygon(0 0,50% 50%,0 100%,0 0,100% 0,50% 50%,100% 100%,100% 0);opacity:.96}
-.envelope-front{position:absolute;inset:0;z-index:3;background:linear-gradient(145deg,#eee5d6 0%,#dfd2bd 100%);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border:1px solid #c5b396}
-.envelope-flap{position:absolute;z-index:4;inset:0 0 auto;height:63%;background:linear-gradient(160deg,#f1e9dc,#d9cbb5);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;transform:rotateX(0deg);transition:transform 1.05s cubic-bezier(.2,.7,.2,1);backface-visibility:hidden;filter:drop-shadow(0 2px 2px #5a483322)}
-.envelope-seal{position:absolute;z-index:5;left:50%;top:55%;transform:translate(-50%,-50%);width:62px;height:62px;border:0;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#d4b66e 0,#ad8739 58%,#80602b 100%);color:#fff8e9;font:20px 'Cormorant Garamond',serif;box-shadow:inset 0 1px 3px #fff8,0 3px 7px #59452e55;cursor:pointer;transition:opacity .35s ease,transform .35s ease}
-.envelope-seal:before{content:"";position:absolute;inset:5px;border:1px solid #f4e3b58c;border-radius:50%}
-.envelope-seal span{font-size:13px;margin:0 1px}
-.envelope-instruction{font:italic 22px 'Cormorant Garamond',serif;color:#806044;margin:34px 0 18px}
-.envelope-enter{border:1px solid #a9823d;background:transparent;color:#806044;padding:12px 27px;font:11px 'Nunito Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;transition:background .25s,color .25s}
-.envelope-enter:hover{background:#a9823d;color:#fff}
+.envelope-left-fold,.envelope-right-fold,.envelope-bottom-fold,.envelope-flap{position:absolute;inset:0}
+.envelope-left-fold{z-index:2;background:linear-gradient(120deg,#c2cbb9,#a8b49f);clip-path:polygon(0 0,50% 50%,0 100%)}
+.envelope-right-fold{z-index:2;background:linear-gradient(240deg,#c6cebd,#a4b09b);clip-path:polygon(100% 0,50% 50%,100% 100%)}
+.envelope-bottom-fold{z-index:3;background:linear-gradient(0deg,#9eac94,#bac4b2);clip-path:polygon(0 100%,50% 50%,100% 100%)}
+.envelope-flap{z-index:4;inset:0 0 auto;height:57%;background:linear-gradient(180deg,#cbd2c2,#b0bba7);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;transition:transform 1.15s cubic-bezier(.2,.7,.2,1);backface-visibility:hidden;filter:drop-shadow(0 3px 4px #414b3c33)}
+.envelope-address{position:absolute;z-index:5;left:0;right:0;bottom:10%;display:flex;flex-direction:column;gap:8px;color:#f8f6ec;text-shadow:0 1px 3px #4c594755;pointer-events:none}
+.envelope-address span{font:italic 26px 'Cormorant Garamond',serif;letter-spacing:.04em}
+.envelope-address small{font:11px 'Nunito Sans',sans-serif;letter-spacing:.24em}
+.envelope-seal{position:absolute;z-index:6;left:50%;top:50%;transform:translate(-50%,-50%);width:88px;height:88px;border-radius:50%;border:0;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#d1c5a1 0,#a89b75 62%,#7f785d 100%);box-shadow:inset 0 2px 5px #fff9,0 4px 10px #414b3c55;cursor:pointer;color:#f8f4e8}
+.envelope-seal:before{content:"";position:absolute;inset:7px;border:1px solid #f5f0dfaa;border-radius:50%}
+.envelope-seal:after{content:"";position:absolute;inset:13px;border:1px solid #f5f0df66;border-radius:50%}
+.seal-monogram{font:19px 'Cormorant Garamond',serif;letter-spacing:.06em}
+.envelope-instruction{font:italic 20px 'Cormorant Garamond',serif;color:#806044;margin:22px 16px 12px}
+.envelope-enter{border:1px solid #a9823d;background:transparent;color:#806044;padding:12px 27px;font:11px 'Nunito Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase}
 .envelope-gateway.is-open .envelope-flap{transform:rotateX(180deg)}
-.envelope-gateway.is-open .envelope-seal{opacity:0;transform:translate(-50%,-50%) scale(.72);pointer-events:none}
-.envelope-gateway.is-open .envelope-card{transform:translateY(-42%) scale(1);opacity:1;z-index:6}
-.envelope-gateway.is-open .envelope-front,.envelope-gateway.is-open .envelope-side-folds{opacity:.22;transition:opacity .6s ease}
+.envelope-gateway.is-open .envelope-seal{opacity:0;transform:translate(-50%,-50%) scale(.6);transition:all .35s ease;pointer-events:none}
+.envelope-gateway.is-open .envelope-card{transform:translateY(-3%) scale(1);opacity:1;z-index:7}
+.envelope-gateway.is-open .envelope-left-fold,.envelope-gateway.is-open .envelope-right-fold,.envelope-gateway.is-open .envelope-bottom-fold{opacity:0;transition:opacity .65s ease}
 .envelope-gateway.is-entered{opacity:0;visibility:hidden;pointer-events:none}
-@media(max-width:600px){.envelope-gateway{padding:18px}.envelope{width:min(370px,88vw);height:60vw;min-height:190px}.envelope-kicker{margin-bottom:36px;font-size:10px}.envelope-instruction{font-size:19px;margin-top:30px}}
+@media(min-width:700px){.envelope{width:min(500px,78vw);height:min(700px,82svh);min-height:520px;border-radius:3px}.envelope-instruction{margin-top:24px}}
+@media(max-width:600px){.envelope{width:100vw;height:100svh;min-height:0}.envelope-address{bottom:11%}.envelope-address span{font-size:23px}.envelope-seal{width:76px;height:76px}.envelope-instruction{font-size:18px;margin:17px 12px 10px}}
 @media(prefers-reduced-motion:reduce){.envelope-gateway,.envelope-flap,.envelope-card,.envelope-seal{transition:none!important}}
 </style>
 </head><body>
 <div class="envelope-gateway" id="envelope-gateway" aria-label="Abrir invitación de boda">
   <div class="envelope-scene">
-    <p class="envelope-kicker">Teresa &amp; Alberto · 28 agosto 2027</p>
     <div class="envelope" id="wedding-envelope">
       <div class="envelope-back"></div>
       <div class="envelope-card"><img src="Invitación de boda en acuarela floral.png" alt="Invitación de boda de Teresa y Alberto"/></div>
-      <div class="envelope-side-folds"></div>
-      <div class="envelope-front"></div>
+      <div class="envelope-left-fold"></div>
+      <div class="envelope-right-fold"></div>
+      <div class="envelope-bottom-fold"></div>
       <div class="envelope-flap"></div>
-      <button class="envelope-seal" id="envelope-open" type="button" aria-label="Romper el sello y abrir el sobre">T<span>&amp;</span>A</button>
+      <div class="envelope-address"><span>Teresa &amp; Alberto</span><small>28 · 08 · 2027</small></div>
+      <button class="envelope-seal" id="envelope-open" type="button" aria-label="Abrir el sobre"><span class="seal-monogram">T&amp;A</span></button>
     </div>
     <p class="envelope-instruction">Una invitación especial, hecha para vosotros</p>
     <button class="envelope-enter" id="envelope-enter" type="button" hidden>Entrar en nuestra boda</button>
